@@ -1,1 +1,0 @@
-Cembul = [Cemul](./Cemul#Cemul)

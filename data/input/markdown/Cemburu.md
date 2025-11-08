@@ -1,1 +1,0 @@
-CEMBURU atau cemburunen, iri (terhadap istrinya atau sebaliknya), dengki (terhadap seseorang yang memiliki lebih banyak uang; = ngerin). Bersicemboren, saling cemburu (misalnya antara suami dan istri)
