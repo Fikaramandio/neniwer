@@ -1,0 +1,43 @@
+8 Chapter I
+sphere, while Bahasa Indonesia (Malay) and Arabic still do. As the language of Islam,
+Arabic is used in a variety of contexts, typically in religious ceremonies and the recitation
+of prayers.
+1.2 Linguistic type
+Gayo is a head-marking language, which features a moderate inventory of verbal and
+nominal prefixes, suffixes, infixes, and circumfixes. The language features three types of
+verbal affixes: voice affixes, valence-increasing affixes, and affixes that derive intransitive
+verbs. Such features are typical of Indonesian-type languages3 such as Balinese, Bahasa
+Indonesia, and the Batak languages.
+Simple verbal clauses in Gayo consist of a VP and a syntactic subject NP (Kroeger
+1993; Manning 1996), which is closely equivalent to the Tagalog 'topic'. The notion of
+'predicate' is used in this grammar to refer to the predicating element of a clause, whether it
+is a verb, NP, or PP. In intransitive clauses, the predicate is represented by a single verb, or
+a verb and an incorporated noun. The subject in Gayo is a purely syntactically defined
+relation. It is represented by a bare NP. The canonical position of the subject is after its
+predicate, as in example (l-la); but it can be fronted to pre-predicate position for discourse
+emphasis, as in example (1-1b ):
+(1-1) a. R[emJalan we.
+INTR-walk 3
+PREDICATE SUBJECT
+'He is walking.'
+b. We rfemJalan.
+3 INTR-walk
+SUBJECT PREDICATE
+'He is walking.'
+Transitive clauses consist of a subject argument and a VP that contains a predicating
+verb marked by one of three voice prefixes as well as a non-subject NP. Example (1-2)
+contains an undergoer-oriented predicate, (1-3) an actor-oriented predicate, and (1-4) a
+decontrol undergoer-oriented predicate. In undergoer-oriented and decontrol undergoer­
+oriented clauses the canonical position of the subject is following its predicate, although it
+can be fronted for discourse emphasis. Actor-oriented predicates are transitive or
+intransitive. Actor-oriented predicates can only be syntactically transitive, i.e. with an
+individuated undergoer that functions as a syntactic argument, in non-basic clauses.
+Transitive actor-oriented clauses can only be non-basic, i.e. where the subject is deleted for
+clause-combining or discourse purposes, or is in pre-predicate position.
+(1-2) l-pangan ama dengke=a.
+UO-eat ""fa�th�e::!r___ meat=that
+PREDICATE NON.SUBJECT SUBJECT
+VP NP
+'Father ate the meat.'
+3
+That is, Non-Philippine-type languages of weste m Austronesia (Himmelmann 2002).

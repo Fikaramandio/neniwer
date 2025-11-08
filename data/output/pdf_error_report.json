@@ -1,0 +1,127 @@
+{
+  "total_entries": 1070,
+  "english_contamination": 527,
+  "error_samples": [
+    {
+      "index": 2,
+      "gayo_word": "aceh",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 3,
+      "gayo_word": "gayo",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 7,
+      "gayo_word": "term",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 10,
+      "gayo_word": "the",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 11,
+      "gayo_word": "kerejen",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 14,
+      "gayo_word": "of",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 15,
+      "gayo_word": "ceh",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 18,
+      "gayo_word": "dalok",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 19,
+      "gayo_word": "alus",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 20,
+      "gayo_word": "language",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 21,
+      "gayo_word": "dalok",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 26,
+      "gayo_word": "tagalog",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 27,
+      "gayo_word": "of",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 28,
+      "gayo_word": "subject",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 29,
+      "gayo_word": "predicate",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 30,
+      "gayo_word": "np",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 37,
+      "gayo_word": "vp",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 38,
+      "gayo_word": "np",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 39,
+      "gayo_word": "np",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    },
+    {
+      "index": 41,
+      "gayo_word": "ama",
+      "pos_tag": "",
+      "reason": "English word contamination"
+    }
+  ],
+  "contamination_rate": "49.3%"
+}

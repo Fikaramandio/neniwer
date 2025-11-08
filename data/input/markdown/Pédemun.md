@@ -1,0 +1,1 @@
+Nama sebuah desa di Gayo Lut, sekarang masuk dalam wilayah administratif Kabupaten Aceh Tengah, Kecamatan Lut Tawar

@@ -1,0 +1,1 @@
+lihat [Jakat](./Jakat#jakat)

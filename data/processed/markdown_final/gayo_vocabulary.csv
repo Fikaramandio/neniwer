@@ -1,0 +1,868 @@
+source_file,gayo_word,pos_tag,indonesian_meaning,example_count,has_cultural_context
+Titok.md,Titok,"Nomina (kata benda) dan Verba (kata kerja, jika digunakan dalam bentuk transitif).","1. **Alat**: Alat berbentuk silinder panjang yang biasanya terbuat dari logam (misalnya tembaga), digunakan untuk menumbuk sirih pinang hingga halus, khususnya untuk orang tua yang tidak memiliki gigi.",0,True
+Sarahkata.md,Sarahkata,Nomina,"Surat pengangkatan atau pengakuan resmi yang dikeluarkan oleh Sultan Aceh kepada para pemimpin (reje) Gayo pada masa lalu, yang juga memberikan gelar ***Kějurun***. Pada masa kemudian, surat serupa juga dikeluarkan oleh Sultan Terakhir Aceh saat berkedudukan di Keumala pada tahun 1887 dan 1888 kepada para reje Gayo terkemuka yang datang memberikan penghormatan.",0,True
+Tampuk.md,Tampuk,,1. **Nomina**:,0,True
+Sarung.md,Sarung,Nomina,"Sarung, selubung, atau pelindung untuk benda tajam seperti pisau atau senjata; juga merujuk pada selaput ketuban (gelembung pembungkus bayi saat lahir) atau bagian luar dari senjata api.",0,True
+Tulak.md,Tulak,verba,"mendorong ke belakang, menolak, mengusir, atau melindungi dari sesuatu yang negatif.",0,True
+Pola.md,Pola,Nomina,"Air nira atau cairan yang dihasilkan dari pohon aren (*pangguh*), biasanya diminum sebagai minuman segar.",0,False
+Tu.md,Tu,Nomina,1. **Tu** → Tebu sebagai tanaman utama untuk menghasilkan gula cair (*[pras](./Pras#pras))* atau sirup *([manisen](./Manis#manisen)*).,0,True
+Pulut.md,Pulut,Nomina,"Beras ketan; jenis beras yang memiliki tekstur lengket saat dimasak. Dalam budaya Gayo, *pulut* sering digunakan dalam berbagai acara adat dan upacara keagamaan.",0,True
+Siput.md,Siput,,,0,True
+Pri.md,Pri,Nomina,"Kata, ucapan, atau pernyataan; diskusi, pembicaraan; masalah, perselisihan.",0,True
+Lawit.md,Lawit,,1. Lama; sudah lama sekali.,0,True
+Weih.md,Weih,nomina / verba (tergantung konteks),"- *Nomina*: air; sungai, kali.",0,True
+Beta.md,Beta,,,0,True
+Lumet.md,Lumet,Adjektiva / Verba,"1. **Adjektiva**: Halus, lembut, atau hancur lembut.",0,True
+Pracut.md,Pracut,,,0,True
+Mera.md,Mera,,"Menunjukkan kecenderungan, keinginan, atau kemungkinan untuk melakukan sesuatu (serupa dengan ""akan"" atau ""mungkin"" dalam bahasa Indonesia).",0,True
+Kucak.md,Kucak,,1. Kecil; tidak luas; ukuran rendah.,0,True
+Kengkam.md,Kengkam,,,0,False
+So.md,So,Pronomina (kata ganti penunjuk),"Kata yang digunakan untuk menunjuk sesuatu atau seseorang yang berada jauh dari pembicara dan lawan bicara, serupa dengan ""itu"" atau ""di sana"" dalam bahasa Indonesia. Kata ini termasuk dalam kategori kata ganti penunjuk untuk orang ketiga, *sō* sering digunakan sebagai lawan dari *sie* (ini) untuk membedakan dua objek, orang, atau kelompok dalam konteks percakapan, dan dapat digunakan secara mandiri maupun sebagai kata sifat.",0,True
+Agen.md,Agen,adverbia/kata sambung (konjungsi komparatif),"lebih baik, sebaiknya",0,False
+Meskin.md,Meskin,Adjektiva,"Miskin, dalam keadaan tidak memiliki harta atau kebutuhan hidup yang cukup. Kata ini digunakan untuk menggambarkan seseorang atau kelompok yang membutuhkan bantuan karena kondisi ekonominya yang lemah.",0,False
+Resek.md,Resek,,"Merobek, membagi, atau mencabik-cabik sesuatu menjadi bagian kecil.",0,True
+Teduh.md,Teduh,,,0,True
+Pat.md,Pat,Nomina,"Pahat, alat yang digunakan untuk mengukir lubang atau membuat pola pada kayu dan logam.",0,True
+Male.md,Male,,"Rantai atau kalung dari daun dan bunga yang diikatkan pada benang (digunakan dalam upacara pemakaman, diletakkan di atas keranda; setelah tiba di kubur, anak-anak mengambil kalung tersebut, menyebar bunga dan daun ke tanah, serta membawa benangnya pulang ke rumah).",0,True
+Beola.md,Beola,,,0,True
+Membar.md,Membar,,,0,True
+Rongka.md,Rongka,,"1. Sebagai **nomina**, kata ini berarti ""kerangka"" atau ""rangkaian struktur utama rumah"" tanpa dinding atau atap, yaitu bagian dasar konstruksi bangunan yang menjadi pondasi untuk membangun rumah.",0,True
+Mekat.md,Mekat,,"Menawarkan barang dagangan keliling, atau *meronda barang dagangan* di kampung-kampung.",0,True
+Tue.md,Tue,Nomina,Sejenis hidangan besar yang ditutup dengan kain (sap) dan berisi sejumlah kecil makanan lezat yang sangat halus. Hidangan ini biasanya disajikan pada acara adat ***Jege Kōl*** di wilayah Gayo Laut.,0,True
+Uyem.md,Uyem,Nomina (Benda),"1. Jenis pohon konifer (pinus atau spruce) yang dikenal sebagai *sala* dalam bahasa Aceh, banyak tumbuh di wilayah pegunungan.",0,True
+Atur.md,Atur,Nomina (dapat berfungsi sebagai verba dalam konteks tertentu).,,0,True
+Lo.md,Lo,,,0,True
+Teik.md,Teik,Verba (intransitif dan transitif),"Naik, memanjat, bertambah, atau masuk ke dalam sesuatu.",0,True
+ama.md,ama,Nomina,"Ayah, bukan hanya ayah kandung (*ama pĕdih*), tetapi juga :",0,True
+Apit.md,Apit,Nomina (benda); Verba (kata kerja dalam bentuk derivatif).,"1. **Nomina**: Alat atau benda yang digunakan untuk menjepit, seperti penjepit kayu untuk menutup karung beras (*karung*) atau alat tradisional yang digunakan dalam upacara khitanan (*ber[majelis](./Majelis#3-makna-sebagai-nomina))*.",0,True
+Acam.md,Acam,,,0,True
+Nahma.md,Nahma,Nomina,"Gelar, pangkat, atau kedudukan seseorang, terutama yang berkaitan dengan jabatan tradisional seperti _reje_. Dalam konteks tertentu, dapat merujuk pada gelar yang dianggap sah atau bahkan gelar yang dirampas/diklaim secara tidak sah.",0,True
+Injon.md,Injon,,,0,True
+Prang.md,Prang,,"1. Konflik, perang atau peperangan, baik dalam arti fisik (pertempuran bersenjata) maupun metaforis (konflik atau perselisihan).",3,True
+Bunyi.md,Bunyi,,,0,False
+Pengo.md,Pengo,Nomina,"Sejenis pohon besar yang mirip dengan pohon surian, tetapi kayunya berwarna lebih terang. Kayu pohon ini biasa digunakan untuk membuat papan dinding rumah.",0,True
+Serapah.md,Serapah,,,0,False
+Pepet.md,Pepet,Verba (kata kerja); Adjektiva (kata sifat dalam konteks derivatif).,"1. **Verba**: Menekan, menjepit, atau menghimpit sesuatu hingga menyebabkan kerusakan fisik, seperti memar, penyok, atau terjepit. Kata ini juga digunakan untuk menggambarkan aksi menekan sesuatu, seperti memeras tebu menggunakan alat tradisional (*dědagu*).",0,True
+Mungkir.md,Mungkir,Verba,"1. Menyangkal, membantah, atau menolak kebenaran sesuatu, seperti tanggung jawab, perkataan, atau hubungan keluarga.",0,True
+Sungguh.md,Sungguh,Adjektiva,"Dengan sungguh-sungguh, benar-benar, atau serius; menunjukkan sesuatu yang dilakukan dengan sepenuh hati tanpa keraguan atau kepura-puraan.",0,True
+Adu.md,Adu,,1. Mengajukan keluhan atau pengaduan terhadap ketidakadilan yang dialami.,0,True
+Teragu.md,Teragu,nomina (kata benda),"sejumlah uang kecil (seperti satu dolar) yang diberikan sebagai tanda atau bukti saat jual beli tanah, baik oleh pembeli maupun penjual kepada tokoh adat setempat (*reje*), untuk mengikat ingatan akan transaksi tersebut; mirip dengan uang panjar atau meterai sebagai simbol sahnya kesepakatan",0,True
+Lape.md,Lape,adjektiva,lapar; rasa kelaparan; tidak terpuaskan (secara kiasan); kondisi kekurangan makanan secara umum atau pada periode tertentu (misalnya musim paceklik).,0,False
+Manggang.md,Manggang,,Nama sebuah kampung yang terletak di dekat Ampa Kolak (Gayo Lues),0,False
+Mas.md,Mas,Nomina,"1. Emas, baik dalam bentuk logam mulia maupun sebagai simbol kekayaan.",0,True
+Sedep.md,Sedep,,"Jenis alat pertanian berbentuk lengkung seperti arit; digunakan untuk memotong rumput, padi, atau tanaman lainnya.",0,True
+Doran.md,Doran,,,0,True
+We.md,We,,,0,True
+Tapak.md,Tapak,,1. Telapak tangan atau telapak kaki; bagian bawah tangan atau kaki manusia dan hewan.,0,True
+Edep.md,Edep,Nomina,"Tata krama, sopan santun, atau perilaku yang menunjukkan rasa hormat terhadap orang lain, terutama tamu. Dalam konteks budaya Gayo, *edep* merujuk pada aturan dan norma kesopanan yang harus dipatuhi dalam interaksi sosial, terutama ketika menerima tamu penting.",0,True
+Barang Karang.md,Barang Karang,,Nama sebuah permukiman di tepi kiri sungai Bōnén,0,False
+Riru.md,Riru,,,0,True
+Anyang.md,Anyang,1. **Nomina**: Jenis makanan.,1. **Nomina**:,0,True
+Aril.md,Aril,,1. _adjektiva_: siap; tersedia; sudah ada di tempat,0,True
+Aceh.md,Aceh,Nomina (nama daerah/negeri),Nama daerah/negeri yang merujuk pada Provinsi Aceh saat ini,0,False
+Uren.md,Uren,,,0,True
+Mbi.md,Mbi,interjeksi / partikel,,0,False
+Kolak.md,Kolak,Adjektiva,"1. Luas, lebar, atau besar dalam arti sesuatu yang menyebar di permukaan datar (misalnya tanah, hutan, atau benda lain yang memiliki dimensi horizontal).",0,True
+Aing.md,Aing,,,0,True
+pedi.md,pedi,,,0,True
+Ucak.md,Ucak,,1. Kecil; tidak luas; ukuran rendah.,0,True
+Bebesi.md,Bebesi,,"Sejenis semak atau tanaman perdu yang bentuknya menyerupai *gandaroesa* (*Cassia alata*). Daunnya digunakan sebagai bahan obat tradisional, dan tanamannya digunakan dalam ritual adat seperti *[tawari](./Tawar#tawari)*.",0,True
+Niriraya.md,Niriraya,,,0,True
+Kebel.md,Kebel,Adjektiva,Tidak dapat terluka atau kebal terhadap serangan fisik maupun magis. Kata ini juga merujuk pada praktik tradisional atau ilmu gaib yang bertujuan untuk memperoleh kekebalan tubuh melalui ritual tertentu.,0,True
+Keliliken.md,Keliliken,Nomina (kata benda),"1. Tempat memasak tradisional yang terbuat dari tanah liat atau susunan batu (biasanya tiga atau lima batu), digunakan untuk menopang panci atau ketel di atas api.",0,True
+Renyel.md,Renyel,,"1. Secara umum, kata ini berarti ""kemudian,"" ""segera,"" ""selanjutnya,"" atau ""langsung"" untuk menunjukkan urutan waktu atau tindakan yang berkelanjutan.",0,False
+Kuren.md,Kuren,Nomina,"Panci tanah liat yang dipanggang untuk memasak nasi, dilengkapi dengan tutup (*kiup*), dibuat secara tradisional oleh masyarakat Gayo. Setiap keluarga memiliki *kuren* sendiri untuk memasak nasi di atas tungku (*lĕpō*) dan menyimpan sejumlah besar *kuren* (hingga 50 atau bahkan 100) di bagian atas rumah pada *paraboeang*, sebagai simbol kekayaan keluarga.",0,True
+Bako.md,Bako,,"Tembakau; hasil tanaman tembakau yang diproses dan digunakan sebagai bahan rokok, isian pipa, atau dalam tradisi adat masyarakat Gayo.",0,True
+Penjelasan.md,Penjelasan,,,0,False
+Icing.md,Icing,Nomina / Verba,1. **Nomina**: Kotoran atau feses manusia.,0,False
+Tipak.md,Tipak,,"1. **Verba**: Menendang dengan kaki atau kuku ke arah belakang atau samping, sering digunakan untuk menggambarkan perilaku hewan seperti kuda yang menendang.",0,True
+Bla.md,Bla,,"Ruang terbuka; tempat yang tidak tertutup atau belum digunakan, khususnya dalam konteks pertanian seperti bagian tanah di sawah yang tidak terkena bajak (antara dua alur bajak).",0,False
+Musim.md,Musim,,"1. Sebagai **nomina**, kata ini berarti ""musim"" atau ""sejarah waktu tertentu"" yang berkaitan dengan siklus alam, seperti musim hujan, musim kemarau, atau periode aktivitas tertentu dalam kehidupan masyarakat.",0,True
+Geip.md,Geip,Adjektiva (kata sifat),"1. Jauh atau sangat jauh, baik secara fisik maupun metaforis.",0,True
+Teturuh.md,Teturuh,Nomina,Jari telunjuk.,0,False
+Ulu.md,Ulu,1. Nomina (untuk menyebut bagian utama atau terdepan).,"1. **Nomina**: Kepala, ujung, atau bagian utama dari sesuatu. Kata ini sering digunakan untuk merujuk pada bagian depan, terpenting, atau terbaik dari suatu objek, makhluk hidup, atau konsep.",0,False
+Cemoh.md,Cemoh,,,0,False
+Pirak.md,Pirak,Nomina,Logam perak; uang perak; dolar.,0,True
+Pancung.md,Pancung,Adjektiva,Kata *pancung* memiliki beberapa makna tergantung pada konteks penggunaannya. Berikut adalah penjelasan untuk setiap makna:,0,True
+Kebes.md,Kebes,Nomina / Verba,"1. **Nomina**: Sensasi kesemutan atau mati rasa pada bagian tubuh tertentu, sering disebabkan oleh tekanan yang lama pada saraf.",0,True
+Peger.md,Peger,1. Nomina,"1. **Nomina**: Pagar atau penghalang yang terbuat dari bahan alami seperti kayu, bambu, tali ijuk, atau tanaman merambat (*uyet*). Fungsinya untuk melindungi area tertentu, seperti rumah, ladang, kebun, atau kandang ternak.",0,True
+Lopah.md,Lopah,,,0,True
+Unuh.md,Unuh,,,0,True
+Ari-ari.md,Ari-ari,,,0,True
+Oyoh.md,Oyoh,,,0,False
+Pepor.md,Pepor,Verba (Kata Kerja),1. Menumbuk padi untuk pertama kalinya dalam proses pengolahan.,0,True
+Was.md,Was,,"- Arti: Bagian dalam, isi dalam, atau bagian terdalam dari sesuatu. Dalam bahasa Indonesia, dapat diterjemahkan sebagai ""bagian dalam"" atau ""interior"".",0,True
+Hakim.md,Hakim,,"Pejabat adat dan agama yang bertugas khusus dalam proses pernikahan dan pengurusan jenazah untuk _kĕjurun_, anak keturunan, dan beberapa tokoh terpandang di wilayah _kĕjurun_ tempat ia berada. Selain itu, kata ini juga digunakan secara luas sebagai sebutan bagi “Pemerintah” atau otoritas tertinggi yang mencakup _sarak òpat_, _dewal mpat sagi_, yaitu empat lembaga otoritas: _reje_, _imem_, _tue_, dan _saudere'_.",0,True
+Prau.md,Prau,,,0,True
+Pantar.md,Pantar,,Melakukan proses menggemukkan atau merawat dengan baik.,0,True
+Keben.md,Keben,Nomina,"Tempat penyimpanan padi yang terbuat dari anyaman bambu atau kulit kayu, berbentuk silinder dengan alas (*pantat ni kĕben*) dan penutup (*tutup ni kĕben*) dari bahan sejenis.",0,True
+Peragih.md,Peragih,Nomina (Kata Benda),"1. mediator, penengah, atau orang yang berusaha menyelesaikan konflik antarpihak;",0,True
+Ules.md,Ules,Nomina,"1. Selimut atau kain pembungkus, biasanya berwarna hitam atau putih, digunakan untuk membungkus tubuh (selimut - terutama anak-anak); dibuat dari kain tenun yang disebut ***Upuh Kio*** atau ***upuh Emet***",0,True
+Arip.md,Arip,,1. Orang yang pandai (terutama dalam ilmu agama),0,True
+Jemerak.md,Jemerak,Verba,"Tertawa terbahak-bahak atau tertawa keras, biasanya dilakukan oleh banyak orang secara bersamaan.",0,False
+Ayo.md,Ayo,**Verba**,1. **Membagi/membagikan** sesuatu kepada beberapa orang atau pihak.,0,True
+Angkan.md,Angkan,1. Konjungsi (dalam beberapa konteks),"1. **Konjungsi/Adverbia**: Digunakan dalam beberapa ungkapan untuk menunjukkan keraguan, ketidakpastian, atau kontradiksi. Kata ini sering diterjemahkan sebagai ""tetapi"", ""namun"", ""mungkin"", atau ""seolah-olah"".",0,False
+Home.md,Home,,,0,False
+Rongok.md,Rongok,,"1. Berarti ""leher"" atau ""bagian tubuh yang menghubungkan kepala dengan badan.""",0,False
+Ulang.md,Ulang,verba,"1. Kembali, pulang (ke tempat asal).",0,True
+Ayu.md,Ayu,,"- Baru; belum lama dibuat, datang, atau terjadi.",0,True
+Biak.md,Biak,,1. Kerabat dari pihak istri *(keluarga ipar)* — seseorang yang menjadi anggota suku atau keluarga tempat seorang wanita menikah masuk.,0,True
+Ancak.md,Ancak,Nomina,"1. Rak terbuat dari anyaman rotan, buluh, atau batang daun aren yang digunakan untuk menjemur ikan atau tembakau di bawah sinar matahari.",0,True
+Koro.md,Koro,Nomina (kata benda),"1. Kerbau, hewan yang sering digunakan sebagai hewan ternak untuk pertanian atau upacara adat.",0,True
+Keber.md,Keber,,"1. Berita, kabar (berasal dari bahasa Arab: *khabar*).",0,True
+Ides.md,Ides,,,0,True
+Jengkerlak.md,Jengkerlak,,,0,True
+Kalang Pines.md,Kalang Pines,,,0,False
+Puket.md,Puket,,,0,True
+Niri.md,Niri,,,0,True
+Le.md,Le,Partikel (Partikel Enklitik),"Partikel penegas atau penekanan makna kepastian/statis dalam predikat; setara dengan ""sungguh"", ""benar-benar"", atau ""memang"" dalam bahasa Indonesia.",0,False
+Neraca.md,Neraca,,"1. Timbangan berbentuk neraca dengan dua baki, digunakan untuk menimbang benda berharga seperti emas atau opium.",0,True
+Nyawa.md,Nyawa,,,0,True
+Legih.md,Legih,Partikel negatif,"Tidak, tidak ada, atau tidak benar (setara dengan ""gere,"" namun lebih jarang digunakan sebagai negasi umum).",0,True
+Melela.md,Melela,,1. Batu api; batu keras (biasanya jenis batu kuarsa atau batu silikat) yang digunakan untuk menghasilkan percikan api ketika dipukulkan pada besi atau logam lain.,0,True
+Pari.md,Pari,,,0,True
+Bebakon.md,Bebakon,Nomina,"Tas kecil yang dianyam, digunakan oleh perempuan di daerah Laut untuk menyajikan perlengkapan sirih (seperti daun sirih, kapur, dan pinang) kepada tamu pada acara-acara tertentu. Pada acara formal, fungsi ini biasanya digantikan oleh *[batil](./Batil#batil)*. Di daerah Gayo Lues, tas ini disebut *[kampil](./Kampil#kampil)*.",0,True
+Abang-abang.md,Abang-abang,,1. Sejenis tumbuhan berkayu keras yang sering digunakan sebagai bahan pembuatan arang.,0,True
+Kukur.md,Kukur,Nomina,"Sejenis burung merpati hutan yang sering dipelihara dalam sangkar di area tungku dapur (*lĕpō*). Burung ini memiliki beberapa varietas berdasarkan warna dan nilai budayanya, serta digunakan dalam aktivitas tradisional seperti pertarungan burung.",0,True
+Deret.md,Deret,,,0,True
+Potek.md,Potek,,"Mengambil atau memotong sebagian dari keseluruhan. Dalam konteks tertentu, kata ini digunakan untuk menggambarkan tindakan mengambil sesuatu (misalnya, pisang) dari satu kesatuan (seperti tandan pisang).",3,False
+Geldok.md,Geldok,,"1. Lekukan atau cekungan pada permukaan tanah, biasanya terletak di antara dua ketinggian (seperti lembah kecil atau depresi).",0,False
+Atuk.md,Atuk,,,0,True
+Geh.md,Geh,,"1. **Konjungsi**: Digunakan untuk menunjukkan urutan waktu atau kejadian, sering kali diterjemahkan sebagai ""ketika"", ""saat"", atau ""setelah"".",0,False
+Ume.md,Ume,,,0,True
+Bedari.md,Bedari,Nomina (kata benda).,"1. Sejenis kura-kura air besar yang ukurannya sangat besar sehingga bisa digunakan sebagai hiburan, misalnya untuk dinaiki seseorang.",0,False
+Kuning.md,Kuning,Adjektiva (kata sifat),"(1) Menunjuk pada warna kuning; (2) Dalam konteks tertentu, juga dapat merujuk pada warna cokelat muda atau merah muda; (3) kunyit",0,False
+Melengkan.md,Melengkan,Konjungsi / Kata penghubung,"Kata yang berarti ""kecuali,"" ""hanya,"" atau ""terkecuali."" Digunakan untuk mengecualikan sesuatu dari suatu pernyataan umum. Dalam konteks formal, sering digunakan sebagai frasa hiasan dalam pidato resmi atau cerita tradisional.",0,True
+Oya.md,Oya,,"- Sebagai **pronomina**: ""itu"" yang menunjuk sesuatu yang dekat dengan **lawan bicara** atau sesuatu yang **telah disebutkan sebelumnya**.",0,False
+Luju.md,Luju,Nomina,"Pisau atau senjata tajam, baik sebagai alat kerja maupun senjata tradisional. Kata ini mencakup berbagai jenis pisau dengan fungsi dan desain yang berbeda-beda.",0,True
+Penimen.md,Penimen,Nomina,"Sebuah tali atau kawat yang digunakan untuk menghubungkan pintu jatuh pada perangkap harimau atau perangkap burung. Saat hewan menyentuh atau menapak di atasnya, pintu tersebut akan jatuh dan menangkap hewan itu.",0,True
+Ko.md,Ko,,,0,True
+Kare.md,Kare,"Verba (dalam bentuk dasar), juga bisa menjadi Nomina tergantung konteks","mengikat dua tiang atau balok dengan tali rotan, lalu diputar melalui sepotong kayu di tengah hingga kedua bagian saling rapat dan membentuk posisi yang tepat",0,True
+Ding.md,Ding,,,0,True
+Langus.md,Langus,,,0,True
+Mangan.md,Mangan,,"Bentuk variasi dari *pangan* yang berarti ""makan"" dalam bahasa Gayo, digunakan dalam beberapa derivasi atau konteks tertentu.",0,False
+Benen.md,Benen,Nomina (Kata Benda),"1. perempuan, wanita (dalam arti umum);",0,True
+Ngkok.md,Ngkok,Verba,"Menirukan suara atau mengeluarkan bunyi seperti seekor babi, biasanya merujuk pada suara geraman atau dengkuran yang dihasilkan oleh babi.",0,False
+Pora.md,Pora,,,0,True
+Jemat.md,Jemat,Nomina,1. Hari Jumat.,0,True
+Tuke.md,Tuke,,1. Perut (bagian dalam tubuh manusia atau hewan).,0,True
+Kemili.md,Kemili,Nomina (kata benda),"1. Sejenis pohon yang menghasilkan biji berminyak (**_kĕmiri_**), yang dimanfaatkan sebagai bumbu masak (sambal) dan juga digunakan oleh anak-anak sebagai mainan seperti kelereng.",0,False
+Dembemir.md,Dembemir,,,0,False
+Bumi.md,Bumi,,,0,False
+Wak-waken.md,Wak-waken,,,0,True
+Mustejeb.md,Mustejeb,,- Terkabul; dijawab (khususnya tentang doa atau permohonan kepada Tuhan).,0,True
+Ta.md,Ta,Partikel,"1. **Kata penghubung atau partikel waktu**: Digunakan untuk menunjukkan urutan waktu, kondisi, atau hubungan logis antara dua peristiwa atau ide.",0,True
+Gegayang.md,Gegayang,Nomina,"1. Rak berbentuk persegi atau bulat dari anyaman bambu yang digantung tinggi di dapur, di atas dapur, untuk menyimpan daging, ikan, atau bahan makanan kering.",0,True
+Pédang.md,Pédang,,,0,True
+Porang.md,Porang,,"Nama sebuah kampung, masyarakatnya sering disebut [Pĕrgayòn](./Pergayon#pĕrgayòn), ada juga nama  sungai – di Gayo Lues.",0,False
+Nipis.md,Nipis,Adjektiva / Verba (bergantung pada konteks),"1. **Adjektiva**: Tipis, halus, atau lemah (berlawanan dengan *tĕbel* yang berarti tebal).",0,False
+Kule.md,Kule,Nomina,"1. **Nomina**: Harimau, sering digunakan sebagai kata dasar untuk merujuk pada hewan predator besar ini dalam masyarakat Gayo.",0,True
+Terbis.md,Terbis,,,0,True
+Gerbol.md,Gerbol,Nomina (Benda) / Verba (Kata Kerja),1. **Nomina**: Tumpukan padi yang diproses selama aktivitas *mĕnggĕrbòl* (penumbukan padi).,0,True
+Matan.md,Matan,,"1. Teks inti atau naskah asli dari sebuah kitab atau karya keagamaan (berasal dari bahasa Arab: *matn*, متن).",0,True
+Renggang.md,Renggang,,,0,True
+Kampil.md,Kampil,Nomina,"Tas anyaman yang digunakan untuk menyimpan perlengkapan sirih. Di wilayah Gayo Laut, tas ini khusus untuk pria, sedangkan di Gayo Lues digunakan oleh pria dan wanita tetapi biasanya dibuat oleh wanita.  (lihat [běbakón](./Bebakon#bĕbakòn))",0,True
+Topong.md,Topong,,,0,True
+Mandi.md,Mandi,,,0,True
+Kulit.md,Kulit,,,0,True
+Guru.md,Guru,,"1. Orang yang memiliki pengetahuan khusus melalui cara metafisik atau rahasia (misalnya dengan mantra, ritual, atau praktik mistik), dan sering dimintai bantuan, dukungan, atau nasihat dalam situasi tertentu.",0,True
+Porak.md,Porak,,,0,True
+Tepor.md,Tepor,verba,"menepor, mengetuk dengan buku-buku jari atau bagian bawah tinju yang terkepal; juga berarti menembakkan kelereng (biasanya ke arah pergelangan kaki lawan atau ke telapak tangan yang terbuka) dalam permainan tradisional",0,True
+Tari.md,Tari,,,0,True
+Urang.md,Urang,,"1. Orang, bangsa, penduduk, atau kelompok manusia tertentu",0,True
+Abu.md,Abu,,,0,False
+Bentor.md,Bentor,,,0,True
+Cakap.md,Cakap,,,0,True
+Penggong.md,Penggong,Nomina,"Sejenis semak yang menghasilkan buah kecil, sering digunakan untuk membuat kalung anak-anak. Buah *pĕnggòng* memiliki dua varian warna:",0,True
+Bagi.md,Bagi,,"Membagi, membagikan, atau mendistribusikan sesuatu kepada beberapa orang atau pihak.",0,True
+Pangkal.md,Pangkal,,1. Modal usaha atau jumlah uang yang digunakan sebagai modal awal dalam berdagang atau menjalankan bisnis (dalam konteks ekonomi).,12,True
+Pegasing.md,Pegasing,Nomina,"Nama sebuah kampung di daerah Laut, yang menurut tradisi berasal dari frasa *""Peger Gasing""*. Kata ini merujuk pada pagar (*[peger](./Peger#peger)*).",0,True
+Anak.md,Anak,Nomina,"1. Anak manusia, keturunan.",0,True
+Wak.md,Wak,,,0,True
+Uki.md,Uki,Nomina,"Ekor atau bagian belakang suatu makhluk hidup (seperti hewan, ikan, atau ular); juga merujuk pada bagian tubuh yang disebut ""pantat"" atau bokong, terutama pada hewan buruan.",0,True
+Saut.md,Saut,Verba,"1. **Dasar**: Menjawab, merespons sesuatu yang ditanyakan atau dikatakan.",0,True
+Tumpul.md,Tumpul,,"Tidak tajam (tentang pisau, golok, dll.), tidak efektif (tentang doa atau mantra), tidak paham (tentang pikiran).",0,True
+Tutuh.md,Tutuh,,,0,False
+Èa.md,Èa,Pronomen demonstratif (Nomina),"Digunakan untuk menunjuk sesuatu dengan nada empatik atau tegas, sering kali dalam konteks waktu atau situasi tertentu. Artinya dapat diterjemahkan sebagai ""itu sekarang"", ""di sana"", ""saat itu"", atau ""ini"".",0,True
+Demem.md,Demem,Nomina,Kondisi demam (peningkatan suhu tubuh secara tidak normal).,0,False
+Mangkar.md,Mangkar,,"- Kuat bekerja; manjur (tentang doa, guru spiritual, obat-obatan tradisional, atau mantra).",0,True
+Rebeb.md,Rebeb,Nomina,1. Alat musik gesek tradisional berupa biola Persia (*Persian violin*) yang juga dibuat dan digunakan dalam budaya Gayo.,0,True
+Mbien.md,Mbien,verba,"1. Kembali, pulang (ke tempat asal atau keadaan semula).",0,True
+Akek.md,Akek,,Sejenis kerang laut; hewan laut berkulit keras yang digunakan sebagai bahan pembuatan cincin atau gelang kecil (_sensim_) yang dipakai oleh pria dan wanita di jari kelingking atau sebagai aksesori pergelangan tangan (_glang pĕngĕngkam_).,0,True
+Deras.md,Deras,,"1. Cepat, gesit, kuat — terutama digunakan untuk menggambarkan gerakan seperti aliran air, angin, atau langkah kaki.",0,False
+Na.md,Na,Kata seru (interjeksi) atau kata penunjuk,"""Ini"", ""nih"", ""ambil"", atau ""lihatlah"". Digunakan untuk menarik perhatian atau menunjukkan sesuatu.",0,True
+Teik-(tik).md,Teik-(tik),Verba (intransitif dan transitif),"Naik, memanjat, bertambah, atau meningkat",0,True
+Dendung.md,Dendung,Nomina,"Sejenis ikan dengan kulit licin, seperti belut, yang biasanya hidup di lubang-lubang batu.",0,False
+Angkap.md,Angkap,1. Nomina,"1. **Nomina**: Sistem pernikahan tradisional dalam masyarakat Gayo yang dikenal sebagai ""ambil-anak"", di mana seorang pria (biasanya orang asing, seperti orang Aceh) diambil sebagai menantu tanpa pembayaran mahar. Dalam sistem ini, pria tersebut secara resmi dimasukkan ke dalam keluarga besar mempelai wanita.",0,True
+Gegrip.md,Gegrip,,"Nasi yang telah dimasak, kemudian dikeringkan di bawah sinar matahari. Nasi ini digunakan sebagai bahan dasar untuk membuat makanan ringan atau camilan tradisional seperti *lue* atau *due kali* (dikenal di daerah Gayo Lues).",0,True
+Elemu.md,Elemu,,,0,True
+Cemperle.md,Cemperle,,,0,False
+Gacip.md,Gacip,Nomina (benda); Verba (kata kerja dalam bentuk derivatif).,"1. **Nomina**: Alat atau bagian tubuh yang berfungsi seperti penjepit, misalnya capit pada kalajengking (*kala*), kepiting (*gerep*), dan udang (*udang*).",0,True
+Olok.md,Olok,,,0,True
+King.md,King,Adjektiva,"Kokoh, kuat, atau erat (mengacu pada sesuatu yang diikat, diperkuat, atau disepakati dengan mantap).",0,False
+Pluk.md,Pluk,,"1. Wadah kecil berbentuk tabung atau kotak, biasanya terbuat dari bambu, tanduk, tempurung kelapa, atau kayu, dilengkapi tutup kayu.",0,True
+Ulen.md,Ulen,,,0,True
+Tatang.md,Tatang,,,0,True
+Sepuh.md,Sepuh,,1. **Mengeras atau mengilapkan logam** melalui proses pendinginan cepat (biasanya dimasukkan ke dalam air).,0,True
+Akul.md,Akul,,Nama tempat; dusun atau perkampungan yang menjadi bagian dari wilayah kampung utama _Pěnósan_.,0,True
+Ah.md,Ah,,,0,True
+Sempul.md,Sempul,,,0,False
+Boh.md,Boh,,,0,True
+Ning.md,Ning,Nomina,"Ragi pertama atau fermentasi awal dari minuman tradisional yang dibuat dari beras ketan, memiliki tingkat kandungan alkohol yang rendah sehingga kurang memabukkan.",0,True
+Ger.md,Ger,Nomina (kata benda),"1. Gagang, batang, atau tangkai dari suatu alat atau objek, seperti gagang cangkul (**_ger jelbang_**), gagang tombak (**_ger kunjur_**), atau pegangan sendok (**_ger sĕn(d)uk_**).",0,False
+A.md,A,,,0,False
+Egel.md,Egel,Adjektiva,"Sombong, angkuh, atau pamer terkait kekayaan, keberanian, atau hal lain yang dianggap membanggakan.",0,False
+Hukum.md,Hukum,Nomina,"Kata ini juga merujuk pada sistem hukum, keputusan hukum, vonis, atau hukuman. Dalam konteks budaya Gayo, *hukum* sering digunakan untuk merujuk pada penegakan norma-norma agama Islam melalui figur seperti *imem*.",0,True
+Ayang.md,Ayang,Nomina,"1. Rak datar berbentuk persegi dari anyaman bambu kecil dengan kerangka kayu, digunakan untuk menaruh makanan persembahan (terutama untuk **[bimeren](./Bimer#2)**).",0,True
+Kalut.md,Kalut,,,0,True
+Cules.md,Cules,,- Pembohong; dusta.,0,True
+Mutelak.md,Mutelak,,"Mutlak, absolut, tidak dapat diganggu gugat.",0,False
+Ike.md,Ike,,,0,True
+Adil.md,Adil,,"1. Adil, tidak berat sebelah; memberi hak kepada yang berhak; tidak memihak; jujur dan bijaksana dalam tindakan atau keputusan.",0,True
+Patok.md,Patok,"Nomina (kata benda) dan Verba (kata kerja, jika digunakan dalam bentuk transitif).",1. Ujung atau bagian yang runcing pada suatu objek.,0,True
+Sulang.md,Sulang,Nomina / Verba,"1. **Nomina**: Benda yang dimasukkan ke dalam mulut, khususnya *bakō sĕnsulang* atau *sara sulang* (gulungan tembakau yang terdiri dari ±10 daun tembakau yang digulung dengan tangan).",0,True
+Griet.md,Griet,,,0,True
+Nti.md,Nti,,"tidak, jangan, agar tidak, biar tidak, sama sekali tidak",0,True
+Lues.md,Lues,,1. Luas; lebar; membentang.,0,True
+Tudung.md,Tudung,,"- **(Nomina)**: Penutup kepala; alat pelindung kepala seperti kain, daun pisang, tikar, atau benda lain yang digunakan untuk melindungi diri dari hujan atau panas.",0,False
+Habib.md,Habib,,"1. Gelar kehormatan bagi keturunan Nabi Muhammad SAW, berasal dari bahasa Arab *habib* (orang yang dikasihi).",0,True
+Mesir.md,Mesir,Nomina,"- Nama sebuah kampung di wilayah Bōnén (Sérbejadi), dan saat ini ada juga daerah yang dinamakan Mesir di Daerah Bebesen",0,False
+Ariraya.md,Ariraya,,,0,True
+Kelas.md,Kelas,,,0,True
+Tĕmpaus.md,Tĕmpaus,,,0,True
+Lambe.md,Lambe,,Menangkap ikan dengan menggunakan *lambé*.,0,True
+Awas.md,Awas,,,0,True
+Sangle.md,Sangle,,1. **Verba Dasar (*menjanglé/menjélé*)**:,0,True
+Senam.md,Senam,,"Warna biru tua atau indigo yang digunakan sebagai zat pewarna, biasanya diperoleh dari bahan alami atau diimpor. Warna ini sering dikaitkan dengan tekstil tradisional.",0,True
+Polok.md,Polok,Verba,"Patah, terputus, atau terbelah menjadi dua atau lebih bagian (biasanya merujuk pada benda berbentuk batang, seperti kayu, lengan, atau jembatan). Kata ini digunakan untuk menggambarkan kondisi suatu objek yang mengalami kerusakan fisik akibat patah.",0,False
+Kande.md,Kande,,Kain kafan — bagian dari kain putih yang digunakan untuk membungkus mayat.,0,True
+Arak.md,Arak,Verba,"1. Mengiringi atau membawa seseorang dalam iring-iringan resmi atau prosesi, biasanya dalam konteks adat atau ritual penting.",0,True
+Tabi.md,Tabi,,,0,True
+Prah.md,Prah,,"Kata kerja yang berarti ""memeras"" atau ""mengeluarkan cairan dari sesuatu."" Dalam konteks sehari-hari, kata ini digunakan untuk menggambarkan tindakan seperti memeras pakaian basah atau memerah susu kerbau.",0,False
+Tertip.md,Tertip,Nomina,"Tata tertib, aturan, atau etika yang mengatur perilaku, ucapan, atau tindakan seseorang agar sesuai dengan norma kesopanan dan kebiasaan yang berlaku. Dalam konteks budaya Gayo, *tertip* mencakup nilai-nilai ketertiban, kesopanan, dan adat istiadat yang dijunjung tinggi dalam masyarakat.",0,True
+Diang.md,Diang,Nomina,"Kekasih, pacar, atau pasangan dalam hubungan asmara. Biasanya, hubungan ini dirahasiakan dari orang tua dan keluarga dekat, tetapi sering kali mendapat dukungan diam-diam dari saudara perempuan atau kerabat perempuan lainnya.",0,True
+Gosok.md,Gosok,Verba,"1. Memiliki ketertarikan, gairah, atau semangat tinggi terhadap suatu aktivitas.",0,True
+Kedah.md,Kedah,,,0,False
+Atang.md,Atang,,,0,False
+Ate.md,Ate,Nomina (bagian tubuh/abstrak),"1. Bagian tubuh yang terletak antara dada (*dede*) dan perut (*tuke*), bagian organ tubuh.",0,False
+Rempak.md,Rempak,Adjektiva,"Lurus ke bawah, rata, atau dipotong dengan tepat pada tempatnya; sesuatu yang dihasilkan dengan presisi dan kesesuaian.",0,False
+Ayak.md,Ayak,,,0,True
+Akir.md,Akir,,"Akhir; bagian terakhir dari suatu masa atau waktu tertentu. Dapat juga berarti terlambat, belakangan, atau sesudahnya.",0,True
+Karat.md,Karat,,,0,True
+Gerbes.md,Gerbes,,"Alat berupa sapu lidi atau kipas terbuat dari ranting dan daun tertentu (seperti *kayu balik angin* dan *kayu rerengen*, atau daun *ongkal*), digunakan dalam ritual pembersihan.",0,True
+Lapis.md,Lapis,,1. Lapisan; susunan berlapis-lapis.,0,True
+Tere.md,Tere,,,0,True
+Pédemun.md,Pédemun,,,0,False
+Depet.md,Depet,,,0,True
+Belale.md,Belale,,,0,True
+Suket.md,Suket,,"Mengukur; secara harfiah digunakan untuk mengukur padi, beras, garam, emas, atau daging dengan alat ukur seperti _aré_, _gating_, _kĕndang_, _kal_, _blah kal_, dan sebagainya. Secara kiasan juga berarti mempertimbangkan atau menimbang suatu perkara, terutama perkara hukum.",0,False
+Akang.md,Akang,,,0,True
+Jule.md,Jule,Verba,"1. Menumbuk padi untuk kedua kalinya dalam proses pengolahan (setelah tahap awal *[pĕpòr](./Pepor#pĕpòr)*), menghasilkan tekstur yang belum halus (*oròs jule*).",0,True
+Pras.md,Pras,Nomina / Verba,1. **Nomina**: Sari tebu yang diperoleh dengan memeras tebu menggunakan alat *[wingen](./Wing#2)* (penggiling) atau *dĕdagu* (alat manual).,0,True
+Ini.md,Ini,,,0,False
+Blah.md,Blah,Nomina,"- **Fisik**: Benda yang terbelah, terpecah, atau terbagi menjadi dua bagian; setengah dari sesuatu yang terbelah; sisi atau kantong dari suatu ruang atau kelompok yang terbagi.",0,True
+Agak.md,Agak,,"1. Perkiraan, dugaan, atau penilaian awal terhadap suatu hal sebelum kepastiannya diketahui.",0,True
+Musuh.md,Musuh,,"1. Sebagai **nomina**, kata ini berarti ""musuh"" atau ""lawan,"" baik dalam konteks individu (musuh pribadi) maupun kelompok (musuh bersama).",0,False
+Rering.md,Rering,,,0,True
+Unggel.md,Unggel,,,0,True
+Mandung.md,Mandung,,,0,False
+Put.md,Put,,,0,True
+Jeroh.md,Jeroh,,,0,False
+Gegoyong.md,Gegoyong,,Sejenis kumbang kayu yang membuat lubang di kayu.,0,False
+Manis.md,Manis,,"1. Menarik, menawan, atau menyenangkan (dalam hal penampilan, kulit, suara, perkataan, dll.)",0,True
+Tepok.md,Tepok,verba,"menepuk, memukul dengan permukaan tangan (telapak tangan) secara lembut atau sebagai ekspresi emosi",0,True
+Busuk.md,Busuk,Nomina,"1. Koin perak kecil bernilai satu *anna*, yang dikeluarkan oleh Perusahaan Hindia Timur Inggris (East India Company) pada tahun 1758-1759 untuk wilayah Arkat - India.",0,True
+Pincung.md,Pincung,Nomina,,0,True
+Selap.md,Selap,Adjektiva / Nomina (bergantung pada konteks),"1. **Adjektiva**: Menyebabkan tidak sadar, membius, atau menghipnotis; memiliki daya magis atau pengaruh kuat yang dapat membuat seseorang tidak merasakan sesuatu (seperti rasa sakit atau kesadaran).",0,True
+Ujang.md,Ujang,,"- Sebutan untuk **pria muda yang belum menikah**, khususnya dalam konteks kekerabatan.",0,True
+Glang.md,Glang,,,0,True
+Taring.md,Taring,,"1. Ditinggalkan, tersisa, atau tertinggal.",0,True
+Inih.md,Inih,,"- **Bibit, benih, biji (terutama padi/palawija yang dibiarkan tua untuk diambil benihnya)**.",0,True
+Lawi.md,Lawi,,"1. Bulu ekor burung tertentu, terutama bulu ekor ayam jantan.",0,False
+Benyer.md,Benyer,,,0,True
+Jema.md,Jema,Nomina,1. Manusia,0,True
+Obem.md,Obem,Nomina,"Abu, sisa pembakaran bahan seperti jerami, rumput kering, bambu, kayu (selama tidak menjadi arang), atau bahan lain yang terbakar namun tidak sepenuhnya menghitam menjadi karbon.",0,False
+Tende.md,Tende,Nomina (kata benda),"1. Tanda, ciri pengenal, atau simbol yang digunakan untuk mengidentifikasi sesuatu, seperti asal-usul kerbau atau makna tertentu dalam kehidupan sehari-hari.",0,True
+Pandak.md,Pandak,,Pendek; tidak panjang *(dalam ukuran atau waktu)*.,0,False
+Pande.md,Pande,,"Seorang ahli atau pandai dalam suatu keterampilan, terutama pandai besi (tukang besi). Dalam konteks umum, kata ini merujuk pada seseorang yang memiliki keahlian dalam suatu bidang tertentu.",9,True
+Kunyit.md,Kunyit,Nomina (kata benda),"Tanaman kurkuma yang dikenal dengan akarnya berwarna kuning terang, sering digunakan sebagai bumbu masakan dan pewarna alami. Dalam beberapa ungkapan, kata ini juga dapat menggantikan kata ""[kuning](./Kuning#kuning)"".",0,True
+Kekap.md,Kekap,,,0,True
+Denden.md,Denden,Nomina (kata benda) dan Verba (kata kerja).,1. **Nomina**: Sesuatu yang tenggelam atau tenggelam dalam air.,0,False
+Jemala.md,Jemala,Nomina,1. *ulu* (kepala),0,True
+Zakat.md,Zakat,,,0,False
+Rondeng.md,Rondeng,,"Nama sebuah perkampungan kecil yang terletak di hilir dari wilayah Pasir, Gayo Lues.",0,True
+penget.md,penget,Verba,"1. Menipu, memperdaya, atau mengelabui seseorang dengan cara licik atau curang.",0,False
+Asam.md,Asam,,"- **Literal**: Rasa **asam/pahit** (*zuir, wrang*), berlawanan dengan *lungi* (manis).",0,True
+Puter.md,Puter,,,0,True
+Loyang.md,Loyang,,Gua Kerbau.,0,True
+Simben.md,Simben,,,0,True
+Cemparam.md,Cemparam,,,0,False
+Kalimah.md,Kalimah,,,0,True
+Pernahma.md,Pernahma,,,0,True
+Betul.md,Betul,,- Lurus; tidak bengkok.,0,True
+Gelduk.md,Gelduk,,"1. **Verba**: Menjadi longgar atau terlepas (karena ukuran yang tidak pas, seperti gigi yang goyang, gagang pisau yang kendur, atau buah yang mulai lepas dari kulitnya).",0,False
+Sedepet.md,Sedepet,,,0,True
+Bujang.md,Bujang,,1. Pria muda; pemuda dewasa.,0,True
+Naan.md,Naan,Adverbia (kata keterangan),"""Lebih banyak"", ""tambahan"", atau ""lagi"".",0,True
+Bedang.md,Bedang,Nomina (kata benda) dan Adjektiva (kata sifat).,"1. **Nomina**: Ukuran lebar atau luas, biasanya digunakan untuk menyebut dimensi suatu benda seperti kain, rumah, atau tikar.",0,True
+Ilang.md,Ilang,,,0,True
+Unusen.md,Unusen,,,0,False
+Kala.md,Kala,,,0,False
+Meta.md,Meta,,,0,True
+Wasil.md,Wasil,,,0,True
+Tutit.md,Tutit,,,0,True
+Beke.md,Beke,,,0,True
+Regang.md,Regang,,,0,False
+Betiken.md,Betiken,Nomina,Lengan (tanpa termasuk tangan).,0,False
+Usaha.md,Usaha,,,0,True
+Geleng.md,Geleng,,"1. **Adjektiva**: Kondisi miring atau condong ke satu sisi, sering digunakan untuk menggambarkan posisi benda atau fenomena alam yang tidak lurus atau simetris.",0,True
+Unjuk.md,Unjuk,Nomina,"1. Mahar atau mas kawin, yaitu jumlah uang yang dibayarkan oleh pihak pengantin pria kepada keluarga pengantin wanita sebagai syarat pernikahan adat. Pembayaran ini melambangkan pelepasan wanita dari garis keturunan asalnya untuk dimasukkan secara resmi ke dalam garis keturunan suaminya.",0,True
+Cemul.md,Cemul,,,0,False
+Atas.md,Atas,1. Nomina (benda/posisi): Menunjuk pada bagian yang lebih tinggi atau posisi vertikal ke atas.,"- **Nomina**: Bagian yang berada di posisi lebih tinggi (vertikal), seperti puncak gunung, atap rumah, atau area tengah rumah adat Gayo (*atas rindung*).",0,True
+Tutur.md,Tutur,,,0,True
+Kikir.md,Kikir,Nomina,"1. Alat berupa kikir yang digunakan untuk mengasah atau mengikis permukaan benda, terutama gigi, tetapi juga dapat digunakan untuk benda lain seperti pisau atau gelang.",0,True
+Ke.md,Ke,,,0,True
+Plies.md,Plies,nomina,nama sebuah kampung di wilayah Gayo Lues.,0,False
+Penumpon.md,Penumpon,Nomina,"Nama khusus untuk sawah yang terletak di daerah Pĕnòsan. Dalam konteks lebih luas, dapat merujuk pada lokasi atau area tertentu yang digunakan untuk ladang pertanian, serupa dengan ""tumpu"" yang juga mengacu pada tempat atau titik penting dalam sistem irigasi atau pengelolaan lahan pertanian.",0,False
+Mandil.md,Mandil,,,0,True
+Jingki.md,Jingki,,,0,True
+Mangkas.md,Mangkas,,- Tidak lagi memiliki kekuatan atau manfaat; kehilangan daya kerja.,0,True
+I.md,I,Preposisi (Kata Depan),"Kata depan yang menunjukkan tempat, posisi, atau keterkaitan dengan suatu hal tertentu. Dapat diterjemahkan sebagai ""di,"" ""pada,"" ""ke,"" ""tentang,"" atau ""mengenai"" tergantung konteksnya.",1,True
+Tanom.md,Tanom,,Mengubur sesuatu atau seseorang.,0,True
+Nae.md,Nae,,"Tidak lagi, tidak pernah lagi, sama sekali tidak ada lagi",0,False
+Serepih.md,Serepih,Adjektiva / Verba,"1. Berlapis-lapis, saling menutupi, atau tersusun secara bertumpuk (biasanya mengacu pada ujung-ujung benda seperti gelang, kain pinggang, atau genteng atap).",0,True
+Pinang.md,Pinang,,,0,True
+Bekat.md,Bekat,,,0,False
+Parik.md,Parik,Nomina / Verba (bergantung pada konteks penggunaan),"1. **Nomina**: Parit, saluran air (di sekitar kampung); selokan (di sepanjang sawah); parit kecil (di sekitar kebun sayur).",0,False
+Dabak.md,Dabak,,- Kebohongan; dusta.,0,True
+Lah.md,Lah,Nomina,"1. Tengah; bagian tengah atau pusat dari suatu objek, lokasi, atau kelompok.",0,True
+Iwih.md,Iwih,Nomina / Adjektiva,"1. Bagian luar, tepi, atau pinggiran (berlawanan dengan *[lah](./Lah#1)*, yang berarti tengah).",0,True
+Tetap.md,Tetap,"adjektiva, verba","1. **Adjektiva**: tenang, tetap, tidak berubah, selalu sama; stabil, pasti, abadi.",0,True
+Cantik.md,Cantik,,1. Batu api; alat pembuat percikan api secara tradisional.,0,True
+Guel.md,Guel,Nomina (kata benda) / Verba (kata kerja),"1. **Sebagai nomina**: Musik, khususnya merujuk pada pertunjukan orkestra tradisional Gayo yang melibatkan alat musik seperti [gong](./Gong#gòng), canang, tambur, rĕpa’i, rĕpana, gĕgĕdèm, gĕgĕndang, kĕcapi, lĕbéōla, dan rĕbep. Juga mencakup tarian dan permainan ritmis seperti.",0,True
+Eat.md,Eat,Verba (kata kerja),"Menarik sesuatu secara perlahan atau bertahap, biasanya dengan upaya yang berulang kali, sering digunakan untuk menggambarkan tindakan menarik sesuatu ke arah pembicara atau penggerak.",0,True
+Krale.md,Krale,,- Anyaman dari bambu/rotan/daun kelapa (dalam bahasa Aceh disebut *bleuët*).,0,False
+Tejem.md,Tejem,,"Tajam (tentang pisau, duri, mata seseorang, buah tertentu seperti asam), kuat (tentang angin), deras (tentang aliran sungai), cepat (dalam bicara atau hitungan), manjur (tentang obat atau mantra), pandai (tentang guru/spiritualis).",0,True
+Kene.md,Kene,,Digunakan setelah ujaran langsung untuk menunjukkan pelaku pembicaraan; mirip dengan “katanya” atau “ujarnya” dalam bahasa Indonesia.,0,False
+Met.md,Met,,,0,True
+Ngga.md,Ngga,Verba,"1. **Verba**: Istilah teknis yang digunakan untuk menunjukkan pembatalan atau penghentian suatu transaksi, perundingan, atau pertunangan yang telah dimulai atau disepakati sebelumnya. Kata ini juga dapat merujuk pada tindakan membatalkan secara sengaja melalui intervensi pihak tertentu.",0,True
+Masam.md,Masam,,"- **Literal**: Rasa **asam/pahit** (*zuir, wrang*), berlawanan dengan *lungi* (manis).",0,True
+Kikah.md,Kikah,Nomina,"1. Kurban atau hewan korban (seperti kerbau, kambing, atau domba) saat seorang bayi yang baru lahir sebagai bagian dari tradisi Islam (*‘aqiqah*).",0,True
+Mari.md,Mari,,,0,True
+Juel.md,Juel,,1. mĕnjuel — memberikan barang dengan imbalan uang atau barter.,0,True
+Mustejep.md,Mustejep,,"1. Berarti ""terkabul"" (dalam konteks doa), yaitu suatu permohonan yang mendapat jawaban atau keberkahan dari Tuhan.",0,False
+Kung.md,Kung,Interjeksi / Onomatope (kata yang menirukan suara),Imitasi bunyi dari suara burung yang disebut **reje bujang**.,0,False
+pèdèt.md,pèdèt,,,0,False
+Ne.md,Ne,,"""Ini!"" atau ""Lihatlah ini!"" digunakan untuk menunjukkan sesuatu secara langsung kepada lawan bicara, sering kali dalam konteks konkret dan fisik.",0,False
+Buet.md,Buet,,1. Pekerjaan; tindakan kerja; aktivitas fisik atau mental.,0,True
+Daling.md,Daling,Nomina (kata benda),"1. Pertumbuhan berbentuk papan atau tonjolan kayu yang terdapat di bagian bawah batang beberapa jenis pohon tertentu, seperti pohon tualang, měrbō, atau kěkabu rimbe.",0,True
+tulu.md,tulu,Numeralia (Bilangan) / Adjektiva (Bilangan Ordinal),1. **Numeralia/Cardinal**: Tiga (digunakan untuk menyatakan jumlah).,0,True
+Kol.md,Kol,Adjektiva,"1. Besar, berukuran besar, atau memiliki dimensi yang signifikan (fisik).",0,True
+No.md,No,Partikel,"partikel kesopanan untuk memberi dorongan, persetujuan, atau pernyataan kerelaan; lebih halus dibandingkan _bō_, _bōh_, atau _bòh_",0,True
+Derong.md,Derong,,,0,False
+Keder.md,Keder,,,0,True
+Dena.md,Dena,Nomina,"Keadaan atau takdir sial yang disebabkan oleh pengaruh roh jahat, sering dianggap sebagai ""penyakit"" (*pěnjakit*) oleh masyarakat Gayo. Kondisi ini diyakini menyebabkan kematian anak-anak pada usia dini, biasanya beberapa bulan setelah kelahiran.",0,True
+Pedih.md,Pedih,Adjektiva / Adverbia,"1. **Adjektiva**: Asli, murni, tidak bercampur, benar-benar sesuatu yang sejati atau otentik.",0,True
+Bur.md,Bur,,,0,True
+Gasing.md,Gasing,Nomina,"1. **Nomina**: Permainan tradisional berbentuk gasing yang terbuat dari kayu, digunakan dalam permainan oleh anak-anak dan remaja. Terdapat beberapa jenis gasing dengan ciri-ciri fisik yang berbeda:",0,True
+Aruah.md,Aruah,,,0,True
+Keis.md,Keis,Verba,Memberikan tendangan atau pukulan (biasanya menggunakan ujung kaki atau benda seperti tongkat) sehingga objek terlempar ke udara atau terpental jauh.,0,False
+Bulang.md,Bulang,,,0,True
+Predeten.md,Predeten,,,0,True
+Timbang.md,Timbang,,"1. (Adjektiva) Seimbang, lurus, atau simetris.",0,True
+Tuski.md,Tuski,,,0,True
+Kirih.md,Kirih,,,0,True
+Cemak.md,Cemak,"1. **Nomina**: Kotoran, kekotoran.",1. **Nomina/Adjektiva**:,0,True
+Dendang.md,Dendang,Nomina,"Sejenis burung air besar, seperti bebek liar atau penyelam, yang dapat bertahan lama di bawah air dan memakan ikan.",0,False
+Konot.md,Konot,,"1. Pendek *(lawan dari panjang, [naru](./Naru#naru))* — baik dalam ukuran fisik (tongkat, benda), waktu (cerita), maupun tinggi badan.",0,False
+Bei.md,Bei,,,0,True
+Kalang.md,Kalang,,,0,False
+Kalas.md,Kalas,,"1. Lapisan bawah atau alas yang digunakan untuk melindungi atau menopang sesuatu, seperti alas tikar, alas padi, atau pelapis kantong sirih.",0,False
+Mesidah.md,Mesidah,Nomina,Nama tempat atau lokasi di sepanjang jalan dari Gayo Laut menuju Pasè. *saat ini nama Kecamatan dalam wilayah Kabupaten Bener Meriah*,0,False
+Kalul.md,Kalul,,,0,False
+Reng.md,Reng,,"1. Berarti ""tampak tua"" atau ""berpenampilan tua"" untuk menggambarkan seseorang yang memiliki ciri-ciri fisik atau sikap yang menyerupai orang tua, meskipun usianya mungkin belum terlalu lanjut.",0,True
+Selang.md,Selang,,,0,True
+Cerak.md,Cerak,,,0,True
+Tetoh.md,Tetoh,Nomina,"Air liur yang keluar dari mulut seseorang, biasanya karena kondisi medis atau sebagai reaksi terhadap makanan yang menggugah selera.",0,False
+Malekat.md,Malekat,,,0,True
+Kunyur.md,Kunyur,Nomina (kata benda),Senjata berbentuk tombak atau lembing yang digunakan dalam berburu dan perang.,0,False
+Tampas.md,Tampas,,"- Tidak memiliki kekuatan lagi; tidak efektif (tentang racun, doa, ilmu gaib/spiritual).",0,True
+Padang.md,Padang,Nomina,1. **Nama tempat**: Nama sebuah desa (*kampoeng*) dan sungai di wilayah Gayo Laut.,0,True
+Duru.md,Duru,Nomina (Benda),1. Sisi bawah atau luar dari bagian rumah tradisional Gayo:,0,True
+S.md,S,Partikel (kata depan atau awalan),"Singkatan dari *sĕ* yang berasal dari *si*, digunakan sebelum vokal. Berfungsi sebagai penanda atau penghubung dalam pembentukan frasa atau kata majemuk.",0,False
+Sa.md,Sa,Nomina (kata bilangan),"Angka satu. Digunakan sebagai kata bilangan mandiri setelah angka bulat (seperti puluhan, ratusan, dan sebagainya) untuk menunjukkan ""dan satu"" atau ""plus satu"". Juga digunakan dengan awalan *kurang* untuk menyatakan ""minus satu"".",0,True
+Aker.md,Aker,,"Akhir; bagian terakhir dari suatu masa atau waktu tertentu. Dapat juga berarti terlambat, belakangan, atau sesudahnya.",0,True
+Jembele.md,Jembele,Verba,"1. Naik tinggi, menjadi tinggi, atau tumbuh tinggi (dapat merujuk pada rumput, air saat hujan deras, atau api saat kebakaran).",0,False
+Dalih.md,Dalih,,"- **Nomina**: Alasan palsu, alasan yang dibuat-buat untuk menghindari sesuatu, atau alasan yang tidak tulus. Setara dengan ""alasan tidak benar"".",0,True
+Mata.md,Mata,Nomina (kata benda),"1. Mata, organ penglihatan pada manusia atau hewan.",0,True
+Mien.md,Mien,verba,"1. Kembali, pulang (ke tempat asal atau keadaan semula).",0,True
+Sige.md,Sige,,"Tangga; alat yang dibuat dari batang bambu tertentu (seperti _uluh kawèn_) dengan cabang-cabangnya sebagai anak tangga, digunakan terutama untuk memetik sirih atau keperluan panjatan lainnya.",0,True
+Kam.md,Kam,,,0,True
+Negri.md,Negri,Nomina (Kata Benda),"1. wilayah, daerah, atau negeri;",0,True
+Jengerlak.md,Jengerlak,,,0,True
+Tentan.md,Tentan,,"Menahan langkah atau gerakan; menurunkan atau meletakkan sesuatu secara perlahan dan hati-hati, terutama benda berat atau rapuh.",0,True
+Pantat.md,Pantat,Nomina,1. Bagian tubuh belakang bawah dari manusia atau hewan (tidak digunakan untuk ikan).,0,True
+Sara.md,Sara,,,0,True
+Pénge.md,Pénge,Verba,Mendengar (to hear).,0,False
+Jabak.md,Jabak,,1. **Kata Benda (Nomina)**:,0,True
+Penimbun.md,Penimbun,Nomina,"Nama sebuah gunung dan juga nama sebuah Jambur atau kawasan yang terletak di sepanjang jalan dari Gayo Deret menuju Gayo Lues, khususnya di wilayah Deret.",0,False
+Slamat.md,Slamat,Adjektiva (kata sifat),"Kata yang menggambarkan keadaan sejahtera, selamat, atau beruntung. Dapat juga digunakan untuk menyatakan harapan keselamatan atau kemakmuran dalam situasi tertentu.",0,False
+Teratak.md,Teratak,nomina (kata benda),1. Sejenis dipan hias yang digunakan untuk membawa makanan kenduri (*kĕnduri mulut*) dari rumah ke tempat acara (di *mĕrĕsah* atau lapangan terbuka).,0,True
+Sihen.md,Sihen,,,1,False
+Pantang.md,Pantang,,"Menjauhi, menghindari sesuatu karena pantang.",0,True
+Mangi.md,Mangi,,"Buah manggis (*Garcinia mangostana*), dengan varian penyebutan khusus di Gayo Lues.",0,False
+Piesen.md,Piesen,,,0,True
+Kedek.md,Kedek,,,0,False
+Barik.md,Barik,,"= [barang](./Barang#2) → sembarang, seenaknya, tak tentu, siapa saja, apa saja",0,False
+Aruk.md,Aruk,,,0,True
+Dep.md,Dep,,,0,True
+Aka.md,Aka,,,0,True
+Mundut.md,Mundut,,,0,True
+Ketaring.md,Ketaring,,1. Bingkai persegi berbahan bambu atau kayu yang mengelilingi tanah di sekitar tungku dapur (*oven*).,0,True
+Rentang.md,Rentang,,,0,True
+Penungguren.md,Penungguren,Nomina,"Banjir, genangan air akibat hujan deras yang menyebabkan air tidak bisa mengalir dengan cepat sehingga menggenangi jalan dan sawah. Dalam konteks tertentu, juga dapat merujuk pada wabah penyakit, terutama kolera.",0,True
+Pun.md,Pun,Nomina,"Paman dari pihak ibu; secara luas, saudara laki-laki dari ibu atau wanita yang dianggap sebagai ""ibu"" dalam budaya Gayo.",0,True
+Sakit.md,Sakit,,"Mendesak, menyakiti, membuat orang lain menderita.",0,True
+Pa.md,Pa,Nomina,"1. **Asal-usul**: Satuan berat emas, secara khusus setara dengan ¼ *teil* atau 4 *mas* emas.",0,True
+Bede'ah.md,Bede'ah,Nomina (kata benda) dan Adjektiva (kata sifat).,"1. **Nomina**: Praktik, kebiasaan, atau adat yang dianggap menyimpang dari ajaran agama atau norma yang diterima, sering merujuk pada tradisi ""kafir"" atau bid'ah dalam konteks keagamaan.",0,True
+Wing.md,Wing,Nomina (Benda),Jenis pohon yang kulit batangnya menghasilkan zat pewarna (*gri*).,0,False
+Aku.md,Aku,Pronomina (kata ganti orang pertama tunggal).,"1. Kata ganti untuk menyebut diri sendiri, ""saya"" atau ""aku"". Digunakan dalam semua situasi dan tidak memiliki konotasi kasar atau tidak sopan.",0,True
+Se.md,Se,,1. Satu; digunakan sebagai awalan (*pra-fix*) sebelum benda atau satuan ukuran untuk menyatakan jumlah tunggal.,0,True
+Ulak.md,Ulak,verba,"kembali, pulang (ke tempat asal atau keadaan semula), baik secara fisik maupun metaforis; dapat juga berarti mengembalikan sesuatu kepada pemiliknya.",0,True
+Kleten.md,Kleten,Nomina,"Ruang kosong di bawah rumah (juga di bawah *mĕrĕsah* atau *kĕben*). Istilah ini digunakan untuk menyebut area di bawah bangunan tradisional yang biasanya berfungsi sebagai tempat penyimpanan, kegiatan rumah tangga, atau ruang lainnya.",0,True
+Mutik.md,Mutik,,,0,False
+Lebah.md,Lebah,,"Lebah; sejenis serangga yang hidup berkelompok dan dikenal karena kemampuan membuat sarang serta menghasilkan madu. Dalam bahasa Gayo, lebah juga bisa merujuk pada tawon (_wespen_) tergantung konteks.",0,True
+Kati.md,Kati,,"agar, supaya, sehingga, dengan tujuan bahwa, karena (dalam konteks sebab-akibat), bagaimana, mengapa, sebab itulah",0,False
+Sebese.md,Sebese,,1. Sebanyak itu; sepanjang itu; sebesar itu.,0,False
+Sepit.md,Sepit,Verba (kata kerja); Nomina (benda dalam konteks derivatif).,"1. **Verba**: Menekan, menjepit, atau memberikan tekanan fisik maupun metaforis kepada sesuatu atau seseorang. Dalam konteks sosial, dapat berarti memaksa atau mendesak seseorang untuk melakukan sesuatu.",0,True
+T.md,T,Awalan (Prefiks),"1. **T** adalah singkatan dari awalan **tĕ-**, yang digunakan sebelum kata dasar yang dimulai dengan vokal.",0,False
+Kempong.md,Kempong,,,0,True
+Serelo.md,Serelo,,,0,True
+Urut.md,Urut,,,0,False
+Selambo.md,Selambo,Nomina,1. Sejenis jaring yang digunakan untuk menangkap ikan besar.,0,True
+Pengit.md,Pengit,Adjektiva,1. Gosong atau hangus akibat terbakar (biasanya merujuk pada memasak nasi).,0,False
+Aji.md,Aji,,"1. Orang yang telah menunaikan ibadah haji ke Mekkah; setara dengan gelar ""Haji"" dalam tradisi Islam.",0,True
+P.md,P,Awalan (Prefiks),1. **Pĕ-** atau **pu-** adalah awalan yang digunakan sebelum kata dasar yang dimulai dengan vokal,0,False
+O.md,O,Interjeksi,"Kata seru yang digunakan untuk mengekspresikan emosi seperti panggilan, rasa kaget, kesedihan, atau rasa sakit. Dalam konteks tertentu, juga digunakan sebagai teriakan untuk mendorong kerbau saat membajak sawah.",0,True
+Gegulungen.md,Gegulungen,,,0,True
+Jembolang.md,Jembolang,,,0,True
+Genye.md,Genye,Nomina (kata benda),"1. Tanaman _Cannabis sativa_, yang kadang-kadang ditanam di antara tanaman tembakau dan digunakan sebagai bahan untuk merokok.",0,False
+Ngi.md,Ngi,Nomina,"Saudara laki-laki atau perempuan yang lebih muda, baik saudara kandung (*ngi [pĕdih](./Pedih#1-hubungan-kekerabatan)*) maupun saudara sepupu dari garis keturunan ayah. Istilah ini digunakan untuk merujuk pada individu yang lebih muda dalam hierarki kekerabatan.",0,False
+Abin.md,Abin,,,0,False
+Tape.md,Tape,Nomina,"Kantong atau tas kecil yang dibuat dari anyaman tikar oleh perempuan, sering kali dihiasi dengan pola indah dan teknik *à jour* (berlubang-lubang seperti renda). Beberapa tapé juga dilapisi dengan lembaran logam tipis berwarna emas atau perak dan dijahit dengan benang katun. Kantong ini digunakan untuk menyimpan berbagai barang kecil.",0,True
+Mbacang.md,Mbacang,Nomina (kata benda).,"Nama sebuah kampung yang terletak di wilayah Gayo Lues, dikenal karena keindahannya dan nilai-nilai budaya lokal yang melekat padanya.",0,True
+Tedong.md,Tedong,,,0,True
+Be.md,Be,,,0,False
+Hal.md,Hal,,"Keadaan, kondisi, situasi, nasib, atau peristiwa yang dialami seseorang.",0,True
+Laya.md,Laya,Nomina,"1. Wabah atau epidemi, khususnya kolera dan penyakit pada hewan ternak.",0,True
+Dis.md,Dis,,,0,True
+Perulangan.md,Perulangan,nomina,"1. Panel kayu yang dipasang pada dinding bagian luar rumah, sekitar tiga jengkal dari tanah, sebagai hiasan atau penguat struktur.",0,True
+Gele.md,Gele,Nomina (kata benda),"1. Sejenis pohon ara (ficus) yang menghasilkan buah dengan rasa asam, sering dimakan mentah atau diolah dengan cara direbus bersama nasi. Terdapat beberapa jenis, seperti **_gele pedih_** (buah kecil dan lebih asam) dan **_gele rau_** (buah lebih besar).",0,True
+Geguk.md,Geguk,,,0,False
+Adi.md,Adi,,"1. Digunakan untuk menyatakan perbandingan antara dua hal; memiliki arti mirip dengan ""daripada"" atau ""dibandingkan dengan"".",0,False
+Tara.md,Tara,,,0,True
+Neniwer.md,Neniwer,Nomina (kata benda),"alat untuk mengusir burung di sawah padi, terbuat dari tali rotan tebal; salah satu ujungnya diikat pada tiang dan ujung lainnya pada sebatang kayu yang dapat bergerak bebas, dilengkapi dengan tali rotan pendek sebagai penggantung agar mudah berbunyi saat ditarik angin",0,True
+Bet.md,Bet,,1. Selalu; terus-menerus; tanpa henti.,0,True
+Gajah.md,Gajah,Nomina,"1. **Nomina**: Gajah, hewan besar yang sering dianggap sebagai simbol kekuatan dan kebijaksanaan dalam masyarakat Gayo.",0,True
+Banan.md,Banan,Nomina (Kata Benda),"1. perempuan, wanita (dalam arti umum);",0,True
+Aci-Aci.md,Aci-Aci,Nomina (benda),Tongkat kayu pendek dan tebal yang dibawa ke luar rumah pada malam hari sebagai alat pelindung atau senjata.,0,False
+Perjak.md,Perjak,,"- Menjajah atau meratakan tanah sawah dengan kaki, biasanya dilakukan sebelum menanam bibit padi (_nombang_).",0,True
+Potalah.md,Potalah,,Bentuk serapan atau gabungan dari kata pòteu Alah dalam bahasa Aceh.,0,False
+Us.md,Us,,,0,False
+Ari.md,Ari,,,0,True
+Eje.md,Eje,Interjeksi / Kata Sapaan,"- Kata sapaan yang digunakan oleh orang dewasa, terutama perempuan, untuk menyapa anak-anak dengan nada lembut dan penuh kasih sayang.",0,True
+Sentabi.md,Sentabi,,,0,True
+Rebek.md,Rebek,,,0,True
+Osah.md,Osah,Verba (intranzitif/transitif),"memberi, menyerahkan, mengizinkan",0,True
+Aer.md,Aer,,1. Air; zat cair bening yang menjadi sumber kehidupan.,0,True
+Baleh.md,Baleh,,"Dewasa; telah mencapai umur atau tingkat pertumbuhan yang memenuhi syarat untuk dianggap sebagai individu yang matang secara fisik, mental, atau hukum (terutama dalam pandangan agama Islam).",0,True
+Akil.md,Akil,,"Cerdas; memiliki akal atau kemampuan berpikir yang cukup untuk memahami tanggung jawab agama dan adat. Dalam konteks hukum Islam dan adat Gayo, kata ini digunakan dalam frasa _**akil [balèh](./Baleh#balèh)**_ yang berarti seseorang telah mencapai usia dan tingkat kematangan intelektual serta fisik untuk dianggap dewasa.",0,True
+Ude.md,Ude,,"- Bentuk singkatan dari **mude**, digunakan untuk menyebut **anggota keluarga tiri**.",0,True
+Catur.md,Catur,,"Nama beberapa jenis permainan yang berasal dari pengaruh India (Engelsch-Indië), sejenis dengan permainan Jawa *macanan*. Dua jenis utamanya adalah:",0,True
+Sawah.md,Sawah,Nomina / Verba,"1. **Dasar**: Mencapai tujuan, tiba di titik akhir, atau mencapai keadaan yang diinginkan.",0,True
+Dene.md,Dene,,"- **Jalan, lintasan, atau cara** untuk mencapai suatu tujuan.",0,True
+Kilang.md,Kilang,Nomina,"1. Mesin jahit model Eropa (yang sudah cukup umum digunakan, terutama di wilayah Gayo Laut).",0,True
+Bentuk.md,Bentuk,,,0,False
+Balut.md,Balut,,,0,True
+Tige.md,Tige,Numeralia (Bilangan) / Adjektiva (Bilangan Ordinal) / Verba (Kata Kerja),"1. **Numeralia/Cardinal**: Tiga (digunakan dalam bilangan majemuk atau sebagai penjelas jumlah; tidak digunakan secara mandiri, berbeda dengan *tulu*).",0,True
+Tawar.md,Tawar,,,0,True
+Mangak.md,Mangak,,Keadaan ikan yang terkapar (bergerak lemah atau tidak berdaya) setelah dibius/dibedakkan dengan *tube* (racun ikan tradisional).,0,True
+Tembusu.md,Tembusu,,Bagian dalam tubuh manusia atau hewan yang merujuk pada usus; sering disebut juga sebagai *tĕtuke lèngkong*.,0,True
+Sempol.md,Sempol,,"Gaya sanggul atau simpul rambut yang biasa digunakan sebagai model tatanan rambut, terutama di kalangan masyarakat tradisional. Ada berbagai model *sempol* yang memiliki makna dan fungsi tertentu sesuai dengan kelompok usia, status sosial, atau budaya.",0,True
+Gelap.md,Gelap,,"1. **Nomina**: Kilauan, cahaya berkilauan, atau pantulan cahaya yang terlihat dari permukaan benda seperti emas, batu permata, baja, kaca cermin, atau air.",0,True
+Plien.md,Plien,verba,"kembali, pulang (khususnya untuk seorang perempuan yang meninggalkan suami dan kembali ke keluarga atau kampung asalnya); mengembalikan sesuatu kepada pemiliknya.",0,True
+Bep.md,Bep,,,0,True
+Serbet.md,Serbet,Nomina,"Minuman tradisional yang terbuat dari sirup gula dengan campuran lada dan sěré (kadang-kadang juga dengan halie dan beras ketan sangrai), biasanya diminum dalam keadaan hangat, khususnya disajikan pada acara-acara perayaan seperti hari raya, pernikahan, atau pesta panen.",0,True
+Ncu.md,Ncu,Nomina,"Anak bungsu dalam keluarga, yang merupakan anak termuda dari saudara-saudaranya. Istilah ini sering digunakan untuk merujuk pada seseorang yang memiliki status sebagai anak bungsu dalam hubungan kekerabatan.",0,False
+Laut.md,Laut,,,0,True
+Jemadil.md,Jemadil,Nomina,Nama bulan kelima dalam kalender Islam (Hijriah).,0,True
+Pra'il.md,Pra'il,,"1. Secara etimologis, kata ini berasal dari bahasa Arab _Fara’idh_, yang merujuk pada hukum waris menurut ajaran Islam (bagian-bagian warisan dalam Al-Qur’an). Namun, dalam konteks bahasa Gayo, kata ini memiliki makna tambahan: ""mengatur"" atau ""memerintah"" seseorang.",0,False
+Abang.md,Abang,,,0,False
+Santir.md,Santir,nomina,selendang; kain penutup bahu atau pinggang; alat gantungan pakaian dari tali yang direntangkan di dalam bilik (kamar),0,True
+Peninyon.md,Peninyon,Nomina,"Nama sebuah tempat, khususnya sebuah dermaga atau pelabuhan kecil yang terletak di Laut. ""Ujung Pĕninyòn"" merujuk pada bagian ujung dari struktur tersebut yang menonjol ke laut.",0,True
+Bloh.md,Bloh,,,0,True
+Klemeng.md,Klemeng,Verba,"Menggerutu, memarahi, atau menegur dengan nada tidak senang. Kata ini digunakan untuk menyatakan tindakan seseorang yang menunjukkan ketidakpuasan atau kemarahan kepada orang lain melalui perkataan.",0,False
+Kacat.md,Kacat,,,0,True
+Mutelong.md,Mutelong,,,0,False
+Mei.md,Mei,,"1. Sebagai **verba**, kata ini berarti ""membawa,"" ""mengajak,"" ""mengikutsertakan"", atau ""mengundang"" seseorang atau sesuatu, baik secara fisik maupun dalam konteks undangan untuk berpartisipasi dalam suatu kegiatan.",0,False
+Iling.md,Iling,,,0,True
+Mude.md,Mude,,1. Muda; belum tua.,0,True
+Bengkuk.md,Bengkuk,,,0,False
+Gende.md,Gende,Adjektiva (kata sifat),"1. Secara harfiah berarti ""dua kali lipat"" atau ""ganda,"" sering digunakan untuk menggambarkan keuntungan atau hasil yang berlipat ganda.",0,False
+kadu.md,kadu,,1. Mengajukan keluhan atau pengaduan terhadap ketidakadilan yang dialami.,0,True
+Kacang.md,Kacang,,Tumbuhan polong-polongan yang bijinya dapat dimakan; sebutan umum untuk berbagai jenis legum yang tumbuh di daerah Gayo.,0,True
+Porol.md,Porol,,"Bagian keras atau inti dari buah tertentu, seperti nangka, nanas, atau batang pisang. Secara kiasan, kata ini juga digunakan untuk menggambarkan sifat keras kepala atau tegar dalam sikap.",0,False
+Sih.md,Sih,,,1,False
+Tempeh.md,Tempeh,,,0,True
+Negeri.md,Negeri,Nomina (Kata Benda),"1. wilayah, daerah, atau negeri;",0,True
+Dedayang.md,Dedayang,Nomina,"Pelayan perempuan yang mengabdi kepada seorang putri, biasanya hanya ditemukan dalam cerita-cerita legenda atau dongeng.",0,True
+Ayunen.md,Ayunen,,,0,True
+Awal.md,Awal,,1. Pisang liar; jenis pisang yang tumbuh secara alami di alam bebas.,0,False
+Alas.md,Alas,,"- Tikar; anyaman yang dibuat oleh perempuan dari daun pandan (*bĕngkuang*) atau bahan sejenis, digunakan sebagai alas tidur, alas duduk, atau alat tradisional lainnya.",0,True
+Mbah.md,Mbah,Verba (kata kerja).,"1. Membawa, mengangkat, atau membawa sesuatu ke suatu tempat.",0,True
+Asaliah.md,Asaliah,,Asal mula; sebab; sumber; sama artinya dengan kata **[asal](./Asal#asal)** dalam beberapa konteks.,0,True
+Abuk.md,Abuk,,1. Gelar turun-temurun bagi Pimpinan tertinggi di  *[Sĕrbejadi](./Serbejadi#serbejadi)*.,0,True
+Aduh.md,Aduh,,"1. Ujaran spontan untuk mengekspresikan perasaan senang, nikmat, atau kepuasan.",0,False
+Unggus.md,Unggus,,,0,True
+Beltek.md,Beltek,Verba,1. **Verba aktif (mĕmbĕltĕki)**: Memecahkan atau menyebabkan benda kecil terbelah/terpecah.,0,True
+Lengkek.md,Lengkek,,Sejenis kerang laut; hewan laut berkulit keras yang digunakan sebagai bahan pembuatan cincin atau gelang kecil (_sensim_) yang dipakai oleh pria dan wanita di jari kelingking atau sebagai aksesori pergelangan tangan (_glang pĕngĕngkam_).,0,True
+Gere.md,Gere,Partikel negatif  - Adverbia,"Tidak, tidak ada, atau tidak benar (setara dengan ""tiada"" dalam bahasa Melayu).",0,True
+Kase.md,Kase,Adverbia (kata keterangan waktu),"Kata yang digunakan untuk menunjuk waktu yang akan datang dalam jangka dekat, serupa dengan ""nanti"" dalam bahasa Indonesia. Kata ini sering digunakan untuk merujuk pada suatu kejadian, tindakan, atau situasi yang diharapkan terjadi setelah waktu sekarang.",0,False
+Emat.md,Emat,,,0,True
+Haril.md,Haril,,1. _adjektiva_: siap; tersedia; sudah ada di tempat,0,True
+Prenggi.md,Prenggi,Nomina,"Kata ini merujuk pada sesuatu yang berasal dari Eropa atau Barat, khususnya terkait dengan budaya, barang, atau orang Eropa (Frankisch/Eropa). Namun, makna spesifiknya tidak diketahui oleh masyarakat Gayo secara umum.",0,True
+Ku.md,Ku,,,0,True
+Cucur.md,Cucur,,,0,True
+Tutu.md,Tutu,,,0,True
+Dendem.md,Dendem,Adjektiva,"Perasaan rindu atau hasrat yang sangat mendalam terhadap seseorang atau sesuatu, biasanya dalam arti positif seperti kerinduan kepada keluarga atau kampung halaman. Namun, dalam konteks tertentu, dapat juga berarti dendam atau keinginan balas dendam.",0,False
+Belbuk.md,Belbuk,Nomina,"Saluran air berbentuk pipa, biasanya terbuat dari batang pohon atau bambu yang digunakan untuk mengalihkan air dari sungai ke sawah atau untuk menguras kolam kecil guna menangkap ikan.",0,True
+Klengking.md,Klengking,Nomina,1. Jari kelingking pada tangan.,0,False
+Teil.md,Teil,Nomina,"1. Satuan berat emas, setara dengan 8 *[kupang](./Kupang#kupang)* atau sekitar 16 dollar dalam perak saat ini, meskipun nilai sebenarnya sering lebih tinggi akibat peningkatan nilai emas dalam beberapa tahun terakhir. Ini adalah definisi asli dari *teil*, yang dikenal sebagai *teil mas*.",0,True
+Kede.md,Kede,,,0,True
+Tikon.md,Tikon,Nomina (Benda),1. Tongkat panjang dari kayu atau besi yang digunakan sebagai alat bantu berjalan.,0,True
+Nge.md,Nge,Adverbia / Partikel,"1. **Adverbia**: **nge** = Sudah, menandakan sesuatu telah selesai, terjadi, atau mencapai tahap akhir. Dalam konteks percakapan, dapat digunakan untuk menyatakan kepastian, kesimpulan, atau penghentian suatu tindakan.",0,False
+Ine.md,Ine,,"- **Ibu kandung atau ibu secara adat/simbolis**, baik dalam konteks keluarga biologis (*ine pĕdih*) maupun keluarga adat (*ine tutur*).",0,True
+Akerat.md,Akerat,,Dunia lain; kehidupan setelah kematian; alam baka atau alam akhirat dalam pandangan masyarakat Gayo sesuai ajaran Islam.,0,True
+Barang.md,Barang,,"barang, harta benda, milik, kekayaan",0,False
+Karo.md,Karo,,,0,True
+Luang.md,Luang,Nomina,"Lubang, rongga, atau celah pada benda tertentu. Kata ini memiliki variasi makna tergantung pada konteks penggunaannya.",0,True
+Renggel.md,Renggel,,"1. Berarti ""berbenturan,"" ""bersinggungan,"" atau ""melawan"" secara figuratif, sering digunakan untuk menggambarkan situasi konflik yang bersifat simbolis atau tidak langsung, seperti ""perang palsu"" atau ""serangan pura-pura.""",0,True
+Tungket.md,Tungket,Nomina (Benda),"1. **tongkat** (alat bantu berjalan), setara dengan *[tikòn](./Tikon#tikòn)*.",0,True
+Bese.md,Bese,,1. Demikian; begitu; seperti itu.,0,True
+Seluk.md,Seluk,,"- Melilit, membelit, menganyam, menyilang",0,True
+Urum.md,Urum,,,0,True
+Nong.md,Nong,Pronomina (kata ganti kepemilikan).,"1. Kata yang menunjukkan sesuatu yang ditujukan atau dimiliki oleh ""[aku](./Aku#aku)"" (saya), serupa dengan *naku* atau *ni aku*.",0,True
+Kawa.md,Kawa,nomina,kopi,0,False
+Akal.md,Akal,,,0,True
+Jege.md,Jege,,1. **tidak tidur**,0,True
+Reje.md,Reje,,,0,True
+Bungkus.md,Bungkus,,,0,True
+Bimer.md,Bimer,Nomina,1. Mimbar (podium) di dalam masjid.,0,True
+Rukun.md,Rukun,Nomina,"1. Lima ""tiang"" atau prinsip dasar dalam Islam (*rukun ni Islâm*), yaitu syahadat, salat, zakat, puasa, dan haji.",0,True
+Supit.md,Supit,,"Buah polong-polongan muda yang belum matang, serupa dengan kacang panjang atau jenis *krambi* (kacang-kacangan) yang masih muda.",0,False
+Acu.md,Acu,,,0,True
+Besi.md,Besi,,,0,False
+Temas.md,Temas,"1. **Adjektiva**: Menyenangkan, nyaman bagi indra.",1. **Adjektiva/Verba**:,0,True
+Arih.md,Arih,,,0,True
+Ebet.md,Ebet,Nomina,"Takdir atau nasib yang ditentukan oleh Tuhan, bersifat abadi dan tidak berubah.",0,True
+Mungge.md,Mungge,Adjektiva / Verba (bergantung pada konteks),"1. **Adjektiva**: Selesai, selesainya suatu pekerjaan, cerita, atau proses; menandakan bahwa sesuatu telah mencapai tahap akhir atau tidak ada lagi yang tersisa untuk dilakukan.",0,True
+Juluk.md,Juluk,"1. Adjektiva (dalam konteks deskriptif, seperti ""terbalik"").","1. **Adjektiva**: Kondisi terbalik, khususnya merujuk pada gasing yang diposisikan dengan ujung bawah menghadap ke atas.",0,True
+Oncos.md,Oncos,,,0,False
+Ralan.md,Ralan,nomina,"jalan (dalam arti jalur/lintasan), cara berjalan (langkah), atau gaya seseorang dalam melangkah",0,True
+Sengkawa.md,Sengkawa,nomina,kopi,0,False
+Mustahil.md,Mustahil,,"1. Berarti ""tidak mungkin,"" ""mustahil,"" atau ""tidak masuk akal"" untuk menggambarkan sesuatu yang tidak dapat terjadi, tidak logis, atau bertentangan dengan akal sehat.",0,False
+Rebah.md,Rebah,Verba / Adjektiva,1. **Verba**: Jatuh atau terbaring datar akibat tertimpa sesuatu (secara harfiah atau metaforis).,0,False
+Pulo.md,Pulo,Nomina,"Pulau; daratan yang dikelilingi oleh air, biasanya lebih kecil dari benua. Dalam beberapa konteks, digunakan sebagai nama tempat atau nama geografis.",0,True
+Sabe.md,Sabe,nomina,"kain atau selendang yang digulung dan dikenakan di bahu oleh perempuan, biasanya dalam acara adat atau upacara penting",0,True
+Uret.md,Uret,,,0,False
+Jogo.md,Jogo,,- Bodoh; sangat tidak cerdas.,0,False
+Tetusuk.md,Tetusuk,Nomina,"Sejenis rumput dengan ujung yang tajam, ditemukan di daerah rawa-rawa, dan sangat dicari sebagai pakan kuda.",0,False
+Serbejadi.md,Serbejadi,nomina (kata benda) – nama tempat/geografi,"nama suatu kawasan atau dataran tinggi yang mencakup wilayah hulu sungai Peureulak (dan anak-anak sungainya seperti Bonén dan Sembuang), serta bagian dari aliran sungai Jĕrnih yang juga disebut *Serbejadi*; merupakan salah satu dari empat dataran tinggi yang secara bersama-sama membentuk wilayah Gayōland (*tanah Gayo*)",0,True
+Parang.md,Parang,,"Alat tajam seperti parang atau golok; biasanya digunakan untuk memotong kayu, rumput, atau bahan lainnya.",0,False
+Keblat.md,Keblat,Nomina,"Arah atau titik yang dituju oleh umat Islam saat melaksanakan salat, yaitu ke arah Ka'bah di Masjidil Haram, Mekkah.",0,False
+Getah.md,Getah,Nomina (kata benda),"1. Getah, yaitu cairan lengket yang dihasilkan oleh beberapa jenis pohon tertentu, sering digunakan sebagai lem untuk menangkap burung atau untuk keperluan perdagangan.",0,True
+Arat.md,Arat,,,0,True
+Me.md,Me,,,0,True
+Ari Suem.md,Ari Suem,,,0,False
+Keting.md,Keting,Nomina,1. Penutup yang terbuat dari daun pisang atau sepotong kain yang digunakan untuk menutup mulut wadah (seperti *buyung*) sebagai penutup akhir.,0,True
+Kalang Memang.md,Kalang Memang,,,0,True
+Ibarat.md,Ibarat,Nomina,"Perumpamaan, kiasan, atau pelajaran yang disampaikan melalui cerita, metafora, atau contoh untuk memberikan pemahaman atau nasihat.",0,False
+Agusen.md,Agusen,,,0,True
+Mane.md,Mane,,1. Kemarin,0,True
+Gergah.md,Gergah,Verba (Kata Kerja),Melakukan penumbukan padi secara kasar untuk pertama kalinya dalam proses pengolahan padi (khusus dalam dialek Gayo Lues).,0,True
+Iok.md,Iok,,,0,False
+Beh.md,Beh,,,0,True
+Paan.md,Paan,Nomina,"1. **Dasar**: Makanan, makan (*pangan*).",0,False
+Kiding.md,Kiding,Nomina,"1. Kaki, termasuk bagian bawah kaki hingga lutut, atau tungkai bawah.",0,True
+Beru.md,Beru,,,0,True
+Jejel.md,Jejel,Adjektiva / Verba (tergantung konteks),"gelisah, tidak tenang; suka bergerak-gerak (terutama mengacu pada hewan seperti kerbau saat makan/menggembala)",0,True
+Jemer.md,Jemer,Nomina,"Nama sungai besar yang mengalir melalui wilayah Deret (mulai dari jamat - Samar Kilang - selat malaka). Kata ini berasal dari kontraksi bahasa Melayu *""jambu air""* (buah jambu air) atau Aceh *""jambō ayé""* (sungai besar), yang kemudian berubah menjadi *jěměr* dalam bahasa Gayo.",0,False
+Budak.md,Budak,,,0,True
+Lompong.md,Lompong,,,0,True
+Rembet.md,Rembet,,Bagian dari portal (serambi) di sisi depan rumah yang terletak di sepanjang *serambi rawan*  (galeri pria) dan *serambi banan* (galeri wanita).,0,True
+Puluh.md,Puluh,Nomina,"Puluhan; satuan bilangan yang menyatakan kelipatan sepuluh. Digunakan untuk menyebut angka-angka dalam sistem penomoran desimal, seperti 10, 20, 30, dan seterusnya.",0,True
+Sempit.md,Sempit,Adjektiva (kata sifat); Verba (kata kerja dalam bentuk derivatif).,"1. **Adjektiva**: Sempit, terbatas, atau tidak luas (biasanya merujuk pada ruang, tempat, atau area fisik lainnya).",0,True
+Kedidi.md,Kedidi,Nomina (kata benda).,"1. Sejenis burung kecil (mirip burung kutilang), yang hidup di dekat air. ***Kĕdidi pasir*** (sejenis burung *kĕdidi* yang sering ditemukan di daerah berpasir atau dekat pantai).",0,True
+Jari.md,Jari,Nomina,"Jari, pada tangan (jari tangan) maupun pada kaki (jari kaki).",0,True
+Atawa.md,Atawa,Konjungsi (kata sambung),"Kata penghubung yang berarti ""atau"" dalam bahasa Indonesia, digunakan untuk menyatakan pilihan antara dua hal atau lebih. Kata ini sering muncul dalam konteks pertanyaan, pernyataan, atau ungkapan yang menawarkan alternatif.",0,False
+Rayoh.md,Rayoh,nomina,darah,0,True
+Lie.md,Lie,,,0,True
+Kebo.md,Kebo,Nomina,"Sejenis jamur yang tumbuh subur di sekitar kotoran kerbau. Selain itu, kata ini juga digunakan sebagai nama sebuah gunung di daerah Pasir (Gayo Lues).",0,False
+Cempa.md,Cempa,,,0,False
+Nuhur.md,Nuhur,Nomina (kata benda),nama salah satu tanda atau cap yang dibuat dengan cara mengukir telinga kerbau untuk menunjukkan bahwa hewan tersebut berasal dari suatu kampung tertentu,0,True
+Per.md,Per,,- Menunjukkan sifat yang sangat kuat *(“sangat” / “sekali”)*,0,False
+Kepantang.md,Kepantang,,"Sama seperti *kepantang*, hanya berbeda dalam penyebutan sesuai dialek setempat.",0,True
+Hel.md,Hel,,,0,True
+Agama.md,Agama,,1. Agama; sistem kepercayaan dan praktik keagamaan yang dianut oleh seseorang atau masyarakat.,0,False
+Upet.md,Upet,Nomina,"Pajak atau iuran yang dibayarkan oleh pemain di tempat perjudian (*pějudén*) kepada pemilik tempat tersebut (*mpu ni judi*), sebagai kompensasi untuk biaya operasional seperti penggunaan minyak lampu.",0,True
+Mese.md,Mese,,1. Demikian; begitu; sedemikian rupa.,0,False
+Tutup.md,Tutup,,,0,False
+Surung.md,Surung,,Mendorong; mendorong ke depan atau ke atas; secara metaforis juga berarti menggerakkan sesuatu lebih cepat atau maju dari waktunya.,0,True
+Geget.md,Geget,,Kerusakan yang disebabkan oleh kelembapan atau serangga seperti ngengat. Dapat merujuk pada kerusakan pakaian akibat serangan ngengat atau kondisi rambut/bulu yang rontok hingga menjadi botak.,0,False
+Nume.md,Nume,Adjektiva / Partikel Penyangkalan,"tidak; bukan; digunakan untuk menyangkal predikat, yaitu menyatakan bahwa subjek bukanlah sesuatu yang disebutkan dalam predikat",0,True
+Cempala.md,Cempala,,,0,False
+Tangkas.md,Tangkas,Verba,"Dalam konteks permainan tradisional gasing (*bĕrgasing*), merujuk pada tindakan seorang pemain luar yang sesekali melemparkan gasingnya ke arah gasing salah satu pihak yang sedang bermain, hanya untuk bersenang-senang atau hiburan.",0,True
+Kupang.md,Kupang,Nomina,"Mata uang perak lama yang memiliki nilai setara dengan 1/16 ringgot atau 1/4 mas (emas). Saat ini jarang ditemukan, tetapi istilah *kupang* juga digunakan untuk merujuk pada koin perak kecil dari Inggris dan Belanda.",0,True
+Dongra.md,Dongra,,,0,False
+Agih.md,Agih,adjektiva / partikel,"cukup, pas-pasan, sedang-sedang saja",0,True
+Sempur.md,Sempur,,"Mengeluarkan sesuatu secara menyembur atau memancar dalam bentuk cairan, seperti darah dari luka, keringat, air liur, atau air dari mulut.",0,False
+Batil.md,Batil,Nomina,"Nampan atau baki tembaga yang digunakan untuk menyajikan daun sirih dan perlengkapan bersirih lainnya kepada tamu sebagai bentuk penghormatan. Dalam beberapa kasus, juga merujuk pada benda serupa yang memiliki fungsi ritual atau simbolis dalam masyarakat Gayo.",0,True
+Edet.md,Edet,Nomina,Istilah *edet* memiliki beberapa makna tergantung pada konteks penggunaannya. Berikut adalah penjelasan untuk setiap makna:,0,True
+Abun.md,Abun,,"1. Syarat, kondisi, atau batasan tertentu yang menyertai suatu pernyataan atau rencana.",0,True
+Pantas.md,Pantas,,,0,True
+Aring.md,Aring,,1. Alat perangkap atau jerat dari rotan untuk menangkap rusa/hewan liar,0,True
+Use.md,Use,,- Kecil; mungil.,0,False
+Jengkat.md,Jengkat,,,0,False
+Ber.md,Ber,,,0,True
+Rom.md,Rom,Nomina,"Padi, yaitu biji-bijian padi yang masih dalam kulit gabah, baik yang masih berada di sawah maupun yang sudah dipanen tetapi masih melekat pada tangkainya.",0,True
+Jakat.md,Jakat,,"Zakat, yaitu kewajiban keagamaan dalam Islam untuk memberikan sebagian hasil panen (seperti padi), hewan ternak (seperti kerbau), atau harta lainnya kepada yang berhak menerima (fakir miskin). Dalam konteks Gayo.",0,True
+Alak.md,Alak,,,0,True
+Tipu.md,Tipu,,"1. **Nomina**: Tipu daya, kecurangan, atau tindakan menipu yang dilakukan untuk memperdaya orang lain.",0,False
+Datu.md,Datu,,,0,True
+Sukut.md,Sukut,,"Kerabat dekat (biasanya _sĕrinen pĕdih_ atau, jika tidak ada, _sĕrinen sara mpu_) yang bertindak sebagai kepala keluarga dalam sebuah acara (_buet_), terutama pernikahan. Ia bertanggung jawab mengatur segala keperluan dan menjadi penghubung utama antara keluarga dengan tamu atau pihak luar selama acara berlangsung.",0,True
+Cemucut.md,Cemucut,,,0,False
+Kangku.md,Kangku,Verba (kata kerja).,"1. Menjadi penjamin atau menanggung sesuatu, seperti utang atau tanggung jawab, untuk orang lain.",0,True
+Demu.md,Demu,Verba,"Bertemu, berjumpa, atau berpapasan dengan seseorang.",0,True
+Tir.md,Tir,,"1. **Adjektiva**: Cepat, sigap, atau tangkas dalam melakukan sesuatu.",0,False
+Mana.md,Mana,Pronomina (kata ganti penunjuk),"Kata yang digunakan untuk menunjuk sesuatu, serupa dengan ""ini"" atau ""itu"" dalam bahasa Indonesia. Biasanya digunakan setelah kata ganti penunjuk lainnya untuk memberikan penegasan atau klarifikasi terhadap objek yang sedang dibicarakan.",0,True
+Ntah.md,Ntah,,,0,True
+Usuh.md,Usuh,,,0,True
+Kekadang.md,Kekadang,Nomina,"1. Pagar atau penghalang sementara yang dibuat untuk keperluan awal, seperti melindungi ladang atau area tertentu sebelum diganti dengan pagar permanen (*peger*).",0,False
+Korong.md,Korong,adjektiva,kenyang; puas; terpenuhi (secara fisik atau emosional); tidak lapar lagi; merasa cukup dan tidak memerlukan tambahan.,0,False
+Majelis.md,Majelis,,,0,True
+sewek.md,sewek,,,0,True
+si.md,si,,,1,False
+Tebang.md,Tebang,Verba (transitif),"Menebang, merambah, atau membersihkan hutan.",0,True
+Padi.md,Padi,,"1. Digunakan untuk menyatakan kuantitas atau kemungkinan yang lebih rendah dari harapan (""saja"", ""hanya"", ""baiklah"").",0,False
+Lembang.md,Lembang,,,0,True
+Upuh.md,Upuh,,,0,True
+Arijeki.md,Arijeki,Nomina,"Rezeki atau sumber penghidupan yang diperoleh seseorang untuk memenuhi kebutuhan hidup. Dalam konteks spiritual, *arijeki* juga merujuk pada karunia Tuhan yang tidak dapat diprediksi dan diatur oleh-Nya.",0,False
+Dere.md,Dere,,- Memukul keras dengan menggunakan kayu tebal atau benda sejenis.,0,True
+Peng.md,Peng,Nomina,1. Tembaga merah.,0,True
+Gelam.md,Gelam,,"1. Bergerak perlahan atau merangkak, biasanya digunakan untuk menggambarkan gerakan serangga seperti kutu atau lice di kepala, atau gerakan orang tua/penyakit yang berjalan sangat pelan.",0,False
+Blo.md,Blo,,,0,True
+Nematen.md,Nematen,,1. Wilayah kekuasaan atau yurisdiksi seseorang (terutama seorang pemimpin seperti *reje*).,0,True
+Cempege.md,Cempege,,,0,True
+Papan.md,Papan,,"Sebuah benda datar yang terbuat dari kayu, bambu, atau bahan sejenisnya, digunakan sebagai bagian struktural atau alat dalam berbagai objek dan bangunan. Dalam konteks budaya Gayo, *papan* memiliki beberapa bentuk khusus sesuai fungsinya.",0,True
+Angkam.md,Angkam,Verba,1. **Verba**: Memasukkan makanan dalam jumlah besar sekaligus ke dalam mulut.,0,False
+Sejuk.md,Sejuk,,,0,True
+Roroh.md,Roroh,,,0,True
+Jik.md,Jik,Verba (Kata Kerja),"1. **Verba aktif (mĕnjik)**: Melepaskan butir padi dsri tangkainya dengan cara diinjak-injak, biasa dilakukan di sawah secara berkelompok.",0,True
+Terlis.md,Terlis,,,0,True
+Pe.md,Pe,Partikel / Adverbia,"1. **Penekanan atau Perhatian Khusus**: Digunakan untuk menekankan kata sebelumnya atau mengarahkan perhatian khusus pada sesuatu. Dapat diterjemahkan sebagai ""juga,"" ""bahkan,"" atau ""mengenai.""",0,True
+Manek.md,Manek,,Manik-manik atau benda kecil berbentuk bulat yang biasanya digunakan untuk perhiasan atau hiasan.,0,True
+Kri.md,Kri,Nomina (Benda),Jenis tanaman yang seratnya digunakan untuk membuat **tali kri** (tali atau benang kuat) yang dipakai dalam pembuatan jaring dan sejenisnya.,0,True
+Kude.md,Kude,Nomina / Verba,"1. **Nomina (Utama)**: Kuda (*paard*), dengan variasi berdasarkan warna kulit:",0,True
+Rabuk.md,Rabuk,,1. Jamur api; jenis jamur lunak dan berpori yang digunakan bersama *[mĕlèla](./Melela#mĕlèla)* dan *[cantik](./Cantik#cantik)* untuk membuat percikan api secara tradisional.,0,True
+Adan.md,Adan,,"1. Azan, Panggilan ritual untuk melaksanakan salat (ibadah wajib umat Islam).",0,False
+Ropa.md,Ropa,,"1. Sebagai **verba intransitif**, kata ini menggambarkan posisi tubuh seseorang atau hewan yang berbaring telungkup dengan bagian tubuh atas sedikit terangkat dari tanah, misalnya dengan kepala bertumpu pada siku (manusia) atau kaki depan terentang (hewan).",0,False
+Penggele.md,Penggele,Nomina,"Sejenis tanaman labu yang menghasilkan buah berbentuk bulat atau lonjong, sering digunakan sebagai wadah atau alat tradisional setelah dikeringkan. Dalam bahasa Laut, dikenal juga sebagai *pĕtukel*, *labu*, *pompun*, atau *kalebas*. Terdapat beberapa jenis *pènggele*, antara lain:",0,True
+Ngkor.md,Ngkor,Verba,Mengeluarkan suara mendengkur (ngorok) saat tidur atau mengeluarkan suara rendah dan dalam seperti geraman harimau. Kata ini dapat digunakan baik untuk manusia yang mendengkur maupun untuk hewan besar seperti harimau yang menggeram.,0,False
+Sembah.md,Sembah,Nomina,"1. Tindakan penghormatan dan kesetiaan, dilakukan dengan cara tertentu sesuai adat.",0,True
+Inget.md,Inget,Nomina (dapat berfungsi sebagai adverbium dan verba dalam konteks tertentu).,Nasihat dari si-empat (*kějurun*) dan aturan dari tujuh (*péngulu*).,0,True
+Niru.md,Niru,,,0,True
+Lembem.md,Lembem,,,0,False
+Sebet.md,Sebet,,1. Sebanyak itu; sebesar itu; sedemikian rupa.,0,True
+Tepat.md,Tepat,,1. Tepat; lurus; tidak menyimpang.,0,True
+Ahal.md,Ahal,,,0,True
+Kerje.md,Kerje,,1. Pernikahan — baik dalam arti formal maupun simbolis.,0,True
+Alam.md,Alam,,,0,True
+Glam.md,Glam,,,0,False
+Nejer.md,Nejer,Adjektiva,dikhususkan atau dipersembahkan bagi Tuhan (biasanya mengenai hewan seperti kerbau yang dijanjikan akan disembelih sebagai bentuk syukur atau pemenuhan nazar),0,True
+Kemenyen.md,Kemenyen,Nomina (kata benda),1. merujuk pada jenis tumbuhan atau getah/resin tertentu.,0,False
+Jemet.md,Jemet,Nomina,"1. Anak dari kutu (bahasa inggis *louse*), yaitu kutu yang masih muda atau dalam tahap perkembangan awal sebelum menjadi dewasa.",0,False
+Cemburu.md,Cemburu,,,0,False
+Glah.md,Glah,Adverbium (Kata Keterangan),"1. menyatakan sikap acuh tak acuh atau membiarkan sesuatu terjadi; biarlah, terserah, silakan saja, tidak apa-apa.",0,False
+Merek.md,Merek,Nomina (dapat berfungsi sebagai verba dalam konteks tertentu).,,0,True
+Nyukut.md,Nyukut,,"Menyengat; tindakan serangga seperti lebah (_lĕbah_), semut (_sidem_) atau tawon ketika menusukkan sengatnya ke tubuh manusia atau hewan.",0,False
+Mi.md,Mi,"adverbia, partikel",,0,True
+Empet.md,Empet,Adjektiva (kata sifat).,"1. **Adjektiva**: Sempit, sesak, atau terbatas (biasanya merujuk pada ruang, jalan, atau area fisik lainnya). Dapat juga digunakan secara metaforis untuk menggambarkan situasi yang terbatas atau tidak nyaman.",0,True
+Pulung.md,Pulung,Nomina,"Bahan atau bahan-bahan yang dicampurkan, terutama untuk membuat ramuan obat. Kata ini merujuk pada komponen-komponen yang digunakan dalam pembuatan obat tradisional.",0,True
+Urem-urem.md,Urem-urem,,,0,True
+Kemali.md,Kemali,,Obat atau **mantra pelindung** yang digunakan untuk melanggar aturan *kemali* secara aman.,0,True
+Klah.md,Klah,,- Cincin logam atau rotan yang melingkar pada sarung atau gagang senjata.,0,False
+Mesing.md,Mesing,Adjektiva,"Terbakar, hangus, gosong, atau terpanggang karena api. Kata ini digunakan untuk menggambarkan kondisi benda atau makanan yang telah rusak akibat terlalu lama terkena api atau panas.",0,False
+Gegur.md,Gegur,,,0,True
+Kangkung.md,Kangkung,Nomina,1. Sejenis kayu yang digunakan sebagai alat untuk mengendalikan hewan liar atau agresif dengan cara diikatkan pada leher hewan tersebut menggunakan tali.,0,False
+Pergayon.md,Pergayon,,"Nama sebuah kampung tempat tinggal masyarakat [Pòrang](./Porang#pòrang). Selain itu, kata ini juga digunakan sebagai nama lain untuk Pòrang.",0,False
+Ayar.md,Ayar,,1. Air; cairan jernih yang menjadi kebutuhan dasar kehidupan.,0,True
+Tempapak.md,Tempapak,,1. Telapak tangan atau telapak kaki; bagian bawah tangan atau kaki yang datar dan lebar.,0,True
+Pencor.md,Pencor,Nomina,"Minuman tradisional hasil fermentasi ketiga dari ragi (*ragi*), yang sangat memabukkan dan hanya diminum di wilayah Gayo Laut, tidak dikenal atau dikonsumsi di Gayo Lues maupun Bebesen.",0,True
+Gong.md,Gong,Nomina (kata benda),"1. Gong, alat musik tradisional yang telah lama dikenal dan digunakan dalam masyarakat Gayo sejak zaman dahulu.",0,True
+Dong.md,Dong,,,0,True
+Pong.md,Pong,Nomina,"Teman, sahabat, pengikut, atau sesuatu yang berhubungan dengan seseorang; juga digunakan untuk merujuk pada orang lain secara umum. Kata ini memiliki makna luas dan dapat digunakan dalam konteks kekerabatan, budaya, atau kehidupan sehari-hari.",0,True
+Naru.md,Naru,,"1. Panjang *(lawan dari pendek, kònòt)* — baik dalam ukuran fisik (panjang tali, rambut), maupun dalam waktu (lama).",0,True
+Siel.md,Siel,,,0,True
+Ter.md,Ter,Preposisi,"Kata yang menunjukkan lokasi atau posisi, sering digunakan untuk menyatakan hubungan tempat seperti ""di sisi"", ""di sekitar"", ""dekat"", ""melewati"", atau ""menuju"". Dalam beberapa konteks, fungsinya mirip dengan _ntang_ dan _těntang_, dan juga kurang lebih sama dengan _kapil_.  Kadang-kadang (terutama sebelum huruf r) menjadi tĕ.",0,True
+N.md,N,Partikel fonetik / Morfem,Neusklank (nasal awalan) yang digunakan dalam pembentukan bentuk dasar verba aktif atau derivasi kata tertentu dalam bahasa Gayo.,0,True
+Kebaen.md,Kebaen,,"- **Nenek dari dunia gaib atau cerita rakyat**, dalam versi bahasa Gayo dari kata Melayu *""kĕbayan""*.",0,True
+Munut.md,Munut,,,0,True
+Serinen.md,Serinen,Nomina,"Istilah yang digunakan untuk menyebut orang-orang dari jenis kelamin yang sama dalam garis keturunan patriarkal yang sejajar. Kata ini mencakup saudara kandung, sepupu kandung, serta anak-anak dari sepupu kandung ayah (*ama*).",0,True
+Prak.md,Prak,,"Kata kerja yang berarti ""berteriak"" atau ""menjerit,"" biasanya sebagai reaksi terhadap rasa takut, kaget, atau kesakitan. Dalam beberapa konteks, kata ini juga dapat digunakan untuk menggambarkan suara keras yang tidak terkendali.",0,False
+Kata.md,Kata,,,0,False
+Usur.md,Usur,Nomina,Istilah *usur* memiliki beberapa makna tergantung pada konteks penggunaannya. Berikut adalah penjelasan untuk setiap makna:,0,True
+Ponok.md,Ponok,Nomina,"Sejenis keris, senjata tradisional dengan mata pahat yang tajam. *Pònòk* bukan dibuat di Aceh atau Gayo, melainkan diimpor dari daerah lain. Terdapat dua jenis utama berdasarkan bentuk mata pahatnya:",0,True
+Sempulo.md,Sempulo,,,0,False
+Bebalut.md,Bebalut,,,0,True
+Kekelang.md,Kekelang,,,0,True
+Prajah.md,Prajah,,"Nama sebuah gunung di wilayah Gayo Deret, yang merupakan lokasi bersejarah tempat situs [Datu Tinjō Langit](./Gegur#tinjo-langit). Gunung ini memiliki nilai spiritual dan budaya yang tinggi bagi masyarakat Gayo.",0,True
+Tabak.md,Tabak,Nomina,1. **Dasar**: Nampan bundar dari kayu yang digunakan untuk menyajikan cawan (gelas) saat ada tamu.,0,True
+Melekat.md,Melekat,,,0,True
+Kundul.md,Kundul,"1. Verba (dalam konteks tindakan, seperti *mĕngunduli* atau *kundulen*)",1. **Verba**: Duduk atau berada dalam posisi tertentu dengan cara yang khas dalam masyarakat Gayo. Kata ini memiliki variasi makna tergantung pada jenis posisi duduk atau situasi sosialnya.,0,True
+Pèdèr.md,Pèdèr,,,0,False
+Kepala.md,Kepala,Nomina,"Pemimpin, ketua, atau kepala (dalam arti kiasan)",0,True
+Aging.md,Aging,,,0,True
+Jambur.md,Jambur,,,0,True
+Peparik.md,Peparik,Nomina,"Nama sebuah kampung di Gayo Lues, yang sebenarnya terdiri dari dua kampung yang berjarak sekitar 15 menit perjalanan satu sama lain, tetapi dalam hal populasi dianggap sebagai satu kesatuan, yaitu *Pĕparik Dekat* dan *Pĕparik Geip*.",0,False
+Atu.md,Atu,Nomina (kata benda).,1. dalam dialek Gayo Lues disebut *watu* : Batu atau benda yang terbuat dari batu.,0,True
+Uyet.md,Uyet,,"Akar; bagian tumbuhan yang biasanya berada di dalam tanah dan berfungsi untuk menyerap air serta zat makanan, serta menegakkan tumbuhan.",0,True
+Eben.md,Eben,Nomina / Verba,"- **Nomina**: Sesuatu yang digunakan sebagai penopang atau pegangan untuk menjaga keseimbangan, seperti tongkat, dinding, atau bambu horizontal yang dipasang pada ketinggian bahu untuk membantu para penuai (jĕma ménjik).",0,False
+Mu.md,Mu,,,0,True
+Pawang.md,Pawang,,,0,True
+Uken.md,Uken,1. Adjektiva (sifat): Menunjuk pada posisi atau arah hulu (bagian yang lebih tinggi dari aliran sungai).,"- **Adjektiva**: Mengacu pada lokasi atau arah yang berada di bagian hulu (ke arah sumber aliran sungai), berlawanan dengan *tōa* (hilir).",0,True
+Wet.md,Wet,Verba (intranzitif),"- bangkit, berdiri (dari posisi duduk atau tidur)",0,True
+Taan.md,Taan,Verba,"1. **Dasar**: Menahan, menahan sesuatu agar tidak bergerak atau melanjutkan.",0,True
+Menter.md,Menter,,1. Sumber air kecil; mata air dari mana air mengalir membentuk anak sungai kecil yang mengalir menuruni lereng gunung.,0,True
+Eas.md,Eas,Nomina (kata benda),Jenis ikan kecil yang ditangkap di Danau selama musim hujan atau musim barat.,0,False
+Ben.md,Ben,,,0,True
+Cat.md,Cat,,,0,True
+Jungket.md,Jungket,,,0,True
+Ragi.md,Ragi,Nomina,1. Pola tenun yang digunakan dalam pembuatan kain tradisional seperti *kětawak* atau *pawak*.,0,True
+Aris.md,Aris,,1. Pintar; cerdas; pandai; jenius,0,True
+Asal.md,Asal,,"1. (Nomina) Asal mula, keturunan, sebab, awal mula, sumber",0,True
+Duduk.md,Duduk,"1. Verba (dalam konteks tindakan, seperti *mĕnduduki*)","1. **Verba**: Duduk atau berada dalam posisi tertentu dengan cara yang khas, sering digunakan sebagai sinonim dari *[kundul](./Kundul#kundul)*. Kata ini juga digunakan untuk menggambarkan situasi di mana seseorang tinggal atau menetap sementara di suatu tempat untuk tujuan tertentu.",0,True
+Wali.md,Wali,,,0,True
+Mah.md,Mah,,"Membawa, mengangkat, mengantar, membawa sesuatu ke suatu tempat atau orang; secara teknis juga digunakan dalam konteks adat seperti pernikahan.",0,True
+Cembul.md,Cembul,,,0,False
+Sipet.md,Sipet,,"Sifat; dalam konteks agama atau adat, merujuk pada sifat-sifat Tuhan. Dalam konteks teknis (hukum/adat), berarti tanda atau jaminan yang diserahkan para pihak sebagai simbol penyerahan perkara kepada Allah untuk diputuskan melalui proses adat (_reje_) atau hukum (_imem_).",0,True
+Bedil.md,Bedil,Nomina (kata benda) dan Verba (kata kerja).,1. **Nomina**: Senapan atau senjata api.,0,True
+Anan.md,Anan,Nomina,"1. Nenek, khususnya digunakan untuk menyebut atau merujuk kepada nenek dalam percakapan sehari-hari (*mpu benen*).",0,True
+Masin.md,Masin,,"Berasa asin; memiliki rasa garam; mengandung kadar garam tinggi (baik dalam makanan, air, atau benda lainnya).",0,True
+Era.md,Era,Nomina,"Hubungan kekerabatan antara seorang pria dengan saudara perempuan (seperti sepupu perempuan) dari istrinya, atau seorang wanita dengan saudara laki-laki (sepupu laki-laki) dari suaminya. Dalam bahasa Indonesia, istilah ini dapat diterjemahkan sebagai ""ipar"" tetapi lebih spesifik merujuk pada hubungan kekerabatan yang terbentuk melalui perkawinan dan berasal dari pihak pasangan.",0,True
+Ngkong.md,Ngkong,Nomina,"Sejenis monyet berekor pendek, sering merujuk pada jenis kera Lampung atau sejenis primata lokal. Dalam konteks geografis tertentu, istilah ini juga digunakan untuk menyebut nama sebuah lokasi, seperti [Ngkòng Bĕtapa](./Selap/#ngkòng-bétapa) yang merupakan nama sebuah areal di Blang Rakal.",0,True
+Kenduri.md,Kenduri,nomina,"1. Himpunan makanan yang disajikan dalam konteks ritual atau upacara, baik berupa doa, perayaan, maupun permohonan perlindungan.",0,True
+Siah.md,Siah,,,0,True
+Mestul.md,Mestul,Nomina,Pistol,0,False
+Bela.md,Bela,,"Ruang terbuka; tempat yang tidak tertutup atau belum digunakan, khususnya dalam konteks pertanian seperti bagian tanah di sawah yang tidak terkena bajak (antara dua alur bajak).",0,True
+Puro.md,Puro,Nomina,"Kantong kecil yang terbuat dari sepotong kain (*ruje*), digunakan oleh wanita dan dijahit di tepi *ketawak* (kain pinggang tradisional - semacam stagen), berfungsi sebagai dompet untuk menyimpan uang.",0,True
+Sembilu.md,Sembilu,Nomina,Pisau bambu kecil yang digunakan untuk memotong tali pusar bayi yang baru lahir dan juga untuk memotong selaput ketuban (*sarung*) bayi.,0,True
+Lelon.md,Lelon,Nomina (kata benda),"1. Hiburan atau kesenangan, terutama dalam konteks kegiatan yang menyenangkan anak-anak kecil.",0,True
+Lede.md,Lede,Nomina (kata benda),"1. Cabai atau merica, yang merupakan salah satu bumbu masak utama dalam masakan tradisional Gayo.",0,True
+Angas.md,Angas,,"Segala sesuatu yang diperlukan untuk bersirih, termasuk daun sirih (**_blō_**), kapur (**_kapur_**), pinang (**_pinang_**), tembakau (**_bakō_**), dan bahan tambahan lainnya seperti gambir (**_kacu_**) atau kulit kayu konyèl (**_kònyèl_**).",0,True
+Derendang.md,Derendang,,- Keadaan redup atau suram; tidak terang benderang.,0,False
+Gegerdip.md,Gegerdip,,,0,False
+Bengkelang.md,Bengkelang,,,0,True
+Matayar.md,Matayar,,1. Sumber; tempat berasalnya sesuatu.,0,True
+Akim.md,Akim,,"Nama jabatan atau gelar dalam masyarakat Gayo untuk seorang pemimpin adat dan agama yang memiliki tugas khusus, terutama dalam penyelenggaraan pernikahan dan pengurusan jenazah bagi anggota _kĕjurun_ tertentu beserta keturunan dan tokoh-tokohnya. Juga digunakan sebagai nama tempat (_blah_) di beberapa wilayah seperti Takingen (Takengen), Bintang, dan Nalun.",0,True
+Rempil.md,Rempil,,,0,True
+Umah.md,Umah,Nomina,"1) Rumah, baik untuk manusia maupun hewan",0,True
+Unen.md,Unen,,,0,True
+Ungger.md,Ungger,,,0,False
+Ite.md,Ite,,,0,True
+Denak.md,Denak,Adjektiva,"Berkaki pendek dengan tubuh yang gemuk, rendah di atas kaki (seperti bebek), atau berperawakan kerdil (baik untuk hewan maupun manusia).",0,True
+Calus.md,Calus,,- Nyaris kena; hanya sedikit meleset.,0,False
+Obeh.md,Obeh,Adjektiva,"Kata sifat yang menggambarkan tekstur atau rasa sesuatu yang licin, berair, dan sedikit pedas. Dalam konteks tertentu, juga dapat digunakan untuk menggambarkan kulit yang halus atau mudah terluka karena usia.",0,False
+Angir.md,Angir,1. Adjektiva,"1. **Adjektiva**: Berbau busuk atau menyengat, biasanya merujuk pada daging mentah, darah, atau ikan yang mulai membusuk (*stinkend*).",0,False
+Rulah.md,Rulah,,- Alat pertanian tradisional berupa sekop atau cangkul kayu panjang yang digunakan untuk meratakan tanah sawah sebelum menanam bibit padi.,0,True
+Dora.md,Dora,,,0,True
+Ulama.md,Ulama,nomina,"1. Orang yang ahli dalam ilmu agama Islam, terutama yang memiliki pengetahuan mendalam tentang Al-Qur’an, Hadis, hukum Islam (*fiqh*), dan ilmu keislaman lainnya.",0,True
+Sirung.md,Sirung,Adjektiva,"Miring, tidak lurus, atau menyimpang dari garis lurus.",0,True
+Niwer.md,Niwer,Nomina (kata benda),"nama sebuah permukiman di daerah Dosun, yaitu permukiman utama dari gugusan kampung yang disebut Dosun, terletak di sepanjang aliran Dusun Hulu dan Tukik",0,False
+Noang.md,Noang,Nomina (kata benda),"sejenis kijang atau domba gunung, hewan liar yang hidup di daerah pegunungan; dagingnya dikonsumsi",0,True
+Cicok.md,Cicok,Verba (kata kerja).,"1. Aksi mematuk dengan paruh, biasanya dilakukan oleh burung atau ayam.",0,True
+Tetulok.md,Tetulok,Nomina,1. Jari telunjuk,0,False
+Jemur.md,Jemur,Nomina / Verba,1. **Nomina**: Padi yang dijemur (dikeringkan) di atas tikar di halaman depan rumah atau di area pengeringan (*blang*) dekat kampung.,0,False
+Murum.md,Murum,,,0,True
+Sibur.md,Sibur,,,0,True
+Legeh.md,Legeh,Adjektiva,"Tidak terikat dengan kuat, longgar, tidak aman, atau tidak terjaga dengan baik sehingga mudah lepas, hilang, atau dicuri; ceroboh atau lalai dalam menjaga sesuatu.",0,False
+Kices.md,Kices,,- Tidak berkah; tidak membawa keberuntungan atau manfaat.,0,True
+En-.md,En-,,"Elemen infix *en-* digunakan untuk mengubah kata dasar menjadi kata baru dengan makna yang lebih spesifik. Infix ini sering kali menunjukkan objek, hasil, atau abstraksi dari sebuah tindakan.",0,True
+Pelasari.md,Pelasari,Nomina,Sejenis semak yang kayunya digunakan untuk membuat bahan pewarna hitam. Kadang-kadang diucapkan sebagai *pĕlas ari*.,0,True
+Suret.md,Suret,,,0,True
+Bacar.md,Bacar,,,0,True
+Teduk.md,Teduk,,,0,True
+Gegiring.md,Gegiring,,"Lonceng kecil yang biasanya digantungkan pada kalung anak-anak atau kantong sirih/tabak ([tapé](./Tape#1)) pemuda. Dalam konteks spiritual, lonceng ini digunakan oleh guru adat (dukun) untuk memanggil semangat (jiwa) seseorang yang hilang dengan menggoyangkannya di atas kepala orang sakit.",0,True
+Mpu.md,Mpu,,,0,True
+Besilo.md,Besilo,,,0,False
+Mbeh.md,Mbeh,Adjektiva (kata sifat) dan Verba (kata kerja).,"1. **Adjektiva**: Menyatakan keadaan habis, selesai, atau tidak tersisa lagi.",0,False
+Ikot.md,Ikot,Nomina,"Ikat, bundel, atau kumpulan benda yang diikat menjadi satu kesatuan.",0,True
+Jeret.md,Jeret,,Menguburkan jenazah.,0,True
+Mestu.md,Mestu,Nomina,"Tanaman perdu dengan bunga yang harum (dikenal juga sebagai sungsèt dalam bahasa Batavia atau nagasari dalam bahasa Sunda). Bunga ini sering digunakan untuk hiasananaman, seperti diselipkan di kerudung atau sanggul. Kayunya memiliki aroma mirip petai (pĕtè), yaitu cengis.",0,True
+Medang.md,Medang,,,0,True
+Gedok.md,Gedok,,- BENGKOK; tidak lurus; berbelok-belok; menyimpang.,0,True
+Pangguh.md,Pangguh,Nomina,"Pohon aren, yang menghasilkan nira (sari pati) dan serat (*ijuk* atau *jaut*).",0,True
+Pon.md,Pon,Nomina,"Lauk pauk yang dimasak dan dibumbui, biasanya disajikan bersama nasi. Dalam konteks budaya Gayo Lues, *pōèn* sering merujuk pada hidangan khas yang disiapkan untuk acara-acara tertentu, seperti perayaan atau kenduri.",0,True
+Allah.md,Allah,,,0,True
+Panggir.md,Panggir,,Memandikan/membersihkan seseorang secara simbolik dengan air *panggir*.,0,True
+Tembege.md,Tembege,Nomina,"Kuningan, yaitu logam campuran tembaga dan seng yang digunakan untuk membuat perhiasan seperti gelang, kalung, dan benda-benda dekoratif lainnya.",0,True
+Mpit.md,Mpit,Nomina (benda); Verba (kata kerja dalam bentuk derivatif).,"1. **Nomina**: Jaminan atau barang yang dijadikan sebagai agunan untuk menanggung utang, misalnya sawah, kerbau, atau harta lainnya. Istilah ini juga digunakan dalam konteks perjudian tradisional untuk menyebut uang jaminan atau taruhan lawan.",0,True
+Pumu.md,Pumu,Nomina,"Tangan atau lengan; bagian tubuh manusia yang digunakan untuk memegang, mengangkat, atau melakukan aktivitas fisik. Dalam beberapa konteks, juga merujuk pada anggota depan hewan seperti harimau, kera, atau kucing.",0,False
+Kalang Pepot.md,Kalang Pepot,,,0,False
+Muter.md,Muter,,,0,False
+Sena.md,Sena,,"Sejenis pohon besar yang rindang dengan bunga yang indah. Pohon ini sering ditemukan di daerah pedesaan dan memiliki nilai budaya serta fungsi sosial dalam masyarakat, seperti tempat pertemuan atau pelaksanaan acara adat.",0,True
+Kalang Bebet.md,Kalang Bebet,,,0,False
+Mandah.md,Mandah,,,0,False
+Kerepe.md,Kerepe,,,0,True
+Kepiah.md,Kepiah,,,0,True
+Hareta.md,Hareta,,,0,True
+Gompol.md,Gompol,Nomina (kata benda),"1. Kantung skrotum, yaitu bagian tubuh yang melindungi dan menampung testis pada hewan jantan. Istilah ini juga dapat digunakan secara kasar untuk merujuk pada manusia.",0,False
+Tengkam.md,Tengkam,Verba (kata kerja),"1. Menangkap, menggenggam, atau menahan sesuatu atau seseorang, baik secara fisik maupun dalam konteks simbolis.",0,True
+Talu.md,Talu,,,15,True
+Tiep.md,Tiep,,"1. **Verba**: Mengejar atau mengejar dengan kekuatan, sering digunakan untuk menggambarkan pergerakan cepat dan intens dalam mengejar seseorang atau sesuatu (seperti anak nakal, binatang liar, atau kerbau yang melarikan diri).",0,False
+Lekat.md,Lekat,,1. Menempel; menempel erat pada sesuatu.,0,True
+Terden.md,Terden,,,0,True
+Tunyel.md,Tunyel,,,0,True
+Amanremu.md,Amanremu,,,0,True
+Jem.md,Jem,,,0,False
+Bulen.md,Bulen,,,0,True
+Due.md,Due,Numeralia (Bilangan) / Adjektiva (Bilangan Ordinal) / Verba (Kata Kerja),1. **Numeralia**: Dua (digunakan dalam bilangan majemuk sebagai pengganti kata asli Gayo *rōa*).,0,True
+Selalu.md,Selalu,,,0,True
+Nitis.md,Nitis,Adjektiva (dalam konteks deskripsi kondisi benda),"bocor, lek (tentang wadah seperti kendi atau panci tanah liat)",0,True
+Akut.md,Akut,,,0,True
+Dem.md,Dem,,,0,False
+Dondang.md,Dondang,,,0,True
+Lusung.md,Lusung,Nomina (kata benda).,"1. Alat penumbuk berbentuk balok, biasanya terbuat dari kayu, digunakan untuk menumbuk bahan seperti padi, rempah-rempah, atau obat-obatan.",0,True
+Mesegit.md,Mesegit,Nomina,"Masjid, tempat ibadah umat Islam yang biasanya memiliki dua tingkat atap (tĕratak) dan puncak (pucak) dari serat aren. Biasanya bangunan ini juga memiliki dinding kayu dan fondasi batu.",0,True
+Tutung.md,Tutung,,,0,False
+Urup.md,Urup,,,0,True
+Pangan.md,Pangan,Nomina / Verba,"1. **Nomina**: Makanan, segala sesuatu yang dimakan untuk memenuhi kebutuhan tubuh.",0,True
+Gorok.md,Gorok,,,0,True
+Cemis.md,Cemis,,Menyentuh/mengenai sasaran secara ringan atau sekilas.,0,False
+Kuweih.md,Kuweih,,,0,True
+Bang.md,Bang,,"1. Partikula yang digunakan untuk menyatakan kemungkinan, keraguan, atau kesan yang tidak pasti; ""mungkin saja"", ""tampaknya"", ""seolah-olah"".",0,True
+Kite.md,Kite,Nomina,"1. Tangga atau anak tangga yang digunakan untuk naik ke rumah, jambur, atau bangunan lainnya seperti *umah rindung*.",0,True
+Abib.md,Abib,,"1. Gelar kehormatan bagi keturunan Nabi Muhammad SAW, berasal dari bahasa Arab *habib* (orang yang dikasihi).",0,True
+Blenye.md,Blenye,,,0,False
+Ringgit.md,Ringgit,,,0,True
+Kaul.md,Kaul,Nomina,"1. Kantong kecil yang dibuat oleh wanita di bagian *kětawak* (bagian pakaian tradisional), digunakan sebagai tempat menyimpan uang.",0,True
+Orot.md,Orot,,,0,True
+Cogah.md,Cogah,,"1. **Kebohongan, dusta** — lebih halus dibanding *cules* (kebohongan besar/parah).",0,True
+Pesam.md,Pesam,,,0,True
+Bu.md,Bu,partikel,,0,True
+Ketape.md,Ketape,Konjungsi,"Tetapi, namun, akan tetapi.",0,False
+Baring.md,Baring,,"= [barang](./Barang#2) → sembarang, seenaknya, tak tentu, siapa saja, apa saja",0,False
+Des.md,Des,,,0,True
+Pepir.md,Pepir,,"1. papan atau bilah dari anyaman rotan (*krale*) yang dipasang sebagai penutup pada sudut depan atap rumah yang menjorok keluar dan miring ke depan, untuk menghalangi masuknya hujan dan angin; sering dihias dengan ukiran kayu",0,False
+E.md,E,afiks pronominal,"Penunjuk kepemilikan atau keikutsertaan subjek/objek pada orang ketiga tunggal atau jamak (*dia*, *mereka*).",0,True
+Pengulu.md,Pengulu,1. Nomina (untuk menyebut gelar atau kepala adat).,"1. **Nomina**: Gelar tradisional untuk pemimpin adat dalam masyarakat Gayo, khususnya di republik-republik kecil Gayo. Istilah ini awalnya digunakan sebagai gelar utama sebelum digantikan oleh *reje* di beberapa daerah. Namun, kedua gelar ini masih digunakan secara bergantian, meskipun preferensi bervariasi menurut wilayah.",0,True
+Urel.md,Urel,,,0,False

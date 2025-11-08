@@ -1,0 +1,35 @@
+Abbreviations and conventions
+ADV adverb LOC2 local preposition pedelpada
+ADVERS adversative MID middle affix
+APP apposition slot MlBI Malay I Bahasa Indonesia
+AO actor orientation N noun
+BCKGR backgrounding NAS nasal
+CAVSl causative suffix NOM nominaliser
+CAVS2 causative prefix NP noun phrase
+CLAR clarification N.SVBJ non-subject
+COMP comparative PAN Proto Austronesian
+CONT continuous aspect POSS possessive
+DC decontrol PP prepositional phrase
+DC.VO decontrolled undergoer PREP preposition
+orientation
+DES descriptive slot PROX proximal location
+DET determiner slot RECIP reciprocal
+OAT dative RED reduplication
+DIR direction REL relative clause
+EMPH emphatic RHET rhetorical question particle
+ENCOVR encouragement SOF softening
+EXCLAM exclamatory TAG question tag
+EXIST existential T.EXT temporal extension
+FACIL facilitative UNC uncertainty
+FOC focus VO undergoer orientation
+(2/3 person actor)
+FREQ frequentative VO.l undergoer orientation
+(1 person actor)
+HORT hortatory V.NOM undergoer-oriented nominaliser
+IMIT imitative V verb
+INSTR instrumental VOC vocative
+INT interrogative VI intransitive verb
+INTENS intensive
+INTR intransitive VP verb phrase
+LOC locative VT transitive verb
+xxi
